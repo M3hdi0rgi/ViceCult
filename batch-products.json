@@ -1,0 +1,172 @@
+[
+  {
+    "id": "vice-expansion-01",
+    "name": "Asura \u2014 Violet",
+    "image": "/assets/expansion/product-01.webp",
+    "category": "hoodies",
+    "price": 280,
+    "accent": "#a855f7",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "Asura \u2014 Violet \u2014 dark streetwear graphic edition.",
+    "active": false,
+    "position": 100
+  },
+  {
+    "id": "vice-expansion-02",
+    "name": "Asura \u2014 Jade",
+    "image": "/assets/expansion/product-02.webp",
+    "category": "hoodies",
+    "price": 280,
+    "accent": "#829b42",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "Asura \u2014 Jade \u2014 dark streetwear graphic edition.",
+    "active": false,
+    "position": 101
+  },
+  {
+    "id": "vice-expansion-03",
+    "name": "Asura \u2014 Crimson",
+    "image": "/assets/expansion/product-03.webp",
+    "category": "hoodies",
+    "price": 280,
+    "accent": "#ad252e",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "Asura \u2014 Crimson \u2014 dark streetwear graphic edition.",
+    "active": false,
+    "position": 102
+  },
+  {
+    "id": "vice-expansion-04",
+    "name": "Post Human",
+    "image": "/assets/expansion/product-04.webp",
+    "category": "hoodies",
+    "price": 280,
+    "accent": "#d52235",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "Post Human \u2014 dark streetwear graphic edition.",
+    "active": false,
+    "position": 103
+  },
+  {
+    "id": "vice-expansion-05",
+    "name": "Crown of Thorns",
+    "image": "/assets/expansion/product-05.webp",
+    "category": "tees",
+    "price": 200,
+    "accent": "#eeeeee",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "Crown of Thorns \u2014 dark streetwear graphic edition.",
+    "active": false,
+    "position": 104
+  },
+  {
+    "id": "vice-expansion-06",
+    "name": "Azure Dragon",
+    "image": "/assets/expansion/product-06.webp",
+    "category": "hoodies",
+    "price": 280,
+    "accent": "#3388ff",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "Azure Dragon \u2014 dark streetwear graphic edition.",
+    "active": false,
+    "position": 105
+  },
+  {
+    "id": "vice-expansion-07",
+    "name": "Ruby Daemon Hoodie",
+    "image": "/assets/expansion/product-07.webp",
+    "category": "hoodies",
+    "price": 280,
+    "accent": "#ff3333",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "Ruby Daemon Hoodie \u2014 dark streetwear graphic edition.",
+    "active": false,
+    "position": 106
+  },
+  {
+    "id": "vice-expansion-08",
+    "name": "Seraphic Eye",
+    "image": "/assets/expansion/product-08.webp",
+    "category": "hoodies",
+    "price": 280,
+    "accent": "#eeeeee",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "Seraphic Eye \u2014 dark streetwear graphic edition.",
+    "active": false,
+    "position": 107
+  },
+  {
+    "id": "vice-expansion-09",
+    "name": "Infernal Rider",
+    "image": "/assets/expansion/product-09.webp",
+    "category": "hoodies",
+    "price": 280,
+    "accent": "#df4632",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "Infernal Rider \u2014 dark streetwear graphic edition.",
+    "active": false,
+    "position": 108
+  },
+  {
+    "id": "vice-expansion-10",
+    "name": "Azazel",
+    "image": "/assets/expansion/product-10.webp",
+    "category": "tees",
+    "price": 200,
+    "accent": "#c3a18e",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "Azazel \u2014 dark streetwear graphic edition.",
+    "active": false,
+    "position": 109
+  }
+]
