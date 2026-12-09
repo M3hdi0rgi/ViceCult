@@ -1,0 +1,410 @@
+[
+  {
+    "id": "original-00",
+    "name": "The Fallen Seraph Hoodie",
+    "image": "assets/art-10.webp",
+    "accent": "#ff3df0",
+    "focus": [
+      22,
+      50,
+      72,
+      50
+    ],
+    "description": "Bone-white wings and a watching eye. The signature Chaos Cult drop.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 0
+  },
+  {
+    "id": "original-01",
+    "name": "Devil Cherub Hoodie",
+    "image": "assets/art-04.webp",
+    "accent": "#ff2a3d",
+    "focus": [
+      25,
+      50,
+      72,
+      50
+    ],
+    "description": "Barbed lettering up front, a crimson cherub devil on the back.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 1
+  },
+  {
+    "id": "original-02",
+    "name": "Machine Heresy Hoodie",
+    "image": "assets/art-13.webp",
+    "accent": "#ff3b3b",
+    "focus": [
+      18,
+      30,
+      48,
+      30
+    ],
+    "description": "Chrome ribcage and red spine running down the sleeves.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 2
+  },
+  {
+    "id": "original-03",
+    "name": "Acid Heresy Hoodie",
+    "image": "assets/art-01.webp",
+    "accent": "#b6ff00",
+    "focus": [
+      30,
+      48,
+      70,
+      48
+    ],
+    "description": "Toxic lime thorns and a hooded reaper. Limited run.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 3
+  },
+  {
+    "id": "original-04",
+    "name": "Mystery Acid Hoodie",
+    "image": "assets/art-07.webp",
+    "accent": "#ff9a1f",
+    "focus": [
+      20,
+      35,
+      47,
+      35
+    ],
+    "description": "Psychedelic all-seeing temple in full DTF colour.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 4
+  },
+  {
+    "id": "original-05",
+    "name": "Biochemical Hoodie",
+    "image": "assets/art-14.webp",
+    "accent": "#9dff00",
+    "focus": [
+      25,
+      50,
+      72,
+      50
+    ],
+    "description": "Neon green biohazard skull with a hazard-ring halo.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 5
+  },
+  {
+    "id": "original-06",
+    "name": "Purple Reaper Hoodie",
+    "image": "assets/art-09.webp",
+    "accent": "#b44dff",
+    "focus": [
+      23,
+      50,
+      73,
+      50
+    ],
+    "description": "A cloaked reaper holding the world, lit by violet lightning.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 6
+  },
+  {
+    "id": "original-07",
+    "name": "Zoro Asura Hoodie",
+    "image": "assets/art-02.webp",
+    "accent": "#a855f7",
+    "focus": [
+      25,
+      45,
+      72,
+      45
+    ],
+    "description": "Three-sword asura on the back, storm purple all around.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 7
+  },
+  {
+    "id": "original-08",
+    "name": "Rononoa Zoro Hoodie",
+    "image": "assets/art-11.webp",
+    "accent": "#7dff3a",
+    "focus": [
+      25,
+      28,
+      72,
+      28
+    ],
+    "description": "Green lightning and kanji with the swordsman at full rage.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 8
+  },
+  {
+    "id": "original-09",
+    "name": "Sleep Token Hoodie",
+    "image": "assets/art-15.webp",
+    "accent": "#ff5a7a",
+    "focus": [
+      25,
+      50,
+      75,
+      50
+    ],
+    "description": "A sword arch sigil in dusk red. Quiet, heavy, ritual.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 9
+  },
+  {
+    "id": "original-10",
+    "name": "Ultra Velum Hoodie",
+    "image": "assets/art-06.webp",
+    "accent": "#c24dff",
+    "focus": [
+      20,
+      28,
+      50,
+      28
+    ],
+    "description": "Veiled hood, sleeve thorns and a coiled serpent crest.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 10
+  },
+  {
+    "id": "original-11",
+    "name": "Post Human Hoodie",
+    "image": "assets/art-03.webp",
+    "accent": "#ff4040",
+    "focus": [
+      25,
+      50,
+      73,
+      50
+    ],
+    "description": "Red-threaded skeleton print on a clean black body.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 11
+  },
+  {
+    "id": "original-12",
+    "name": "Cosmic Ascension Hoodie",
+    "image": "assets/art-08.webp",
+    "accent": "#3da5ff",
+    "focus": [
+      25,
+      30,
+      72,
+      30
+    ],
+    "description": "A glowing blue figure rising through a red sunburst.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 12
+  },
+  {
+    "id": "original-13",
+    "name": "Crimson Chaos Hoodie",
+    "image": "assets/art-12.webp",
+    "accent": "#ff2d55",
+    "focus": [
+      27,
+      50,
+      75,
+      50
+    ],
+    "description": "Blood-red heavyweight with icy blue star spikes.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 13
+  },
+  {
+    "id": "original-14",
+    "name": "Electric Vine Hoodie",
+    "image": "assets/art-05.webp",
+    "accent": "#b84dff",
+    "focus": [
+      22,
+      32,
+      48,
+      32
+    ],
+    "description": "Violet vines crawl the sleeves and hood. Full set.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 14
+  },
+  {
+    "id": "original-15",
+    "name": "FALLEN ORACLE",
+    "image": "assets/art-16.webp",
+    "accent": "#ff70bf",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "240 GSM \u00b7 100% cotton \u00b7 oversized",
+    "category": "tees",
+    "price": 200,
+    "active": true,
+    "position": 15
+  },
+  {
+    "id": "original-16",
+    "name": "HOUND OF RUIN",
+    "image": "assets/art-17.webp",
+    "accent": "#ff70bf",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "240 GSM \u00b7 100% cotton \u00b7 oversized",
+    "category": "tees",
+    "price": 200,
+    "active": true,
+    "position": 16
+  },
+  {
+    "id": "original-17",
+    "name": "AZURE MOURNING",
+    "image": "assets/art-18.webp",
+    "accent": "#ff70bf",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "240 GSM \u00b7 100% cotton \u00b7 oversized",
+    "category": "tees",
+    "price": 200,
+    "active": true,
+    "position": 17
+  },
+  {
+    "id": "original-18",
+    "name": "CHROME RELIQUARY",
+    "image": "assets/art-19.webp",
+    "accent": "#ff70bf",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "240 GSM \u00b7 100% cotton \u00b7 oversized",
+    "category": "tees",
+    "price": 200,
+    "active": true,
+    "position": 18
+  },
+  {
+    "id": "original-19",
+    "name": "RUBY MASK",
+    "image": "assets/art-20.webp",
+    "accent": "#ff70bf",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "240 GSM \u00b7 100% cotton \u00b7 oversized",
+    "category": "tees",
+    "price": 200,
+    "active": true,
+    "position": 19
+  },
+  {
+    "id": "original-20",
+    "name": "OUROBOROS HOUND",
+    "image": "assets/art-21.webp",
+    "accent": "#ff70bf",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "240 GSM \u00b7 100% cotton \u00b7 oversized",
+    "category": "tees",
+    "price": 200,
+    "active": true,
+    "position": 20
+  },
+  {
+    "id": "original-21",
+    "name": "SAINT OF NOISE",
+    "image": "assets/art-22.webp",
+    "accent": "#ff70bf",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "240 GSM \u00b7 100% cotton \u00b7 oversized",
+    "category": "tees",
+    "price": 200,
+    "active": true,
+    "position": 21
+  },
+  {
+    "id": "original-22",
+    "name": "CHROME DOGS",
+    "image": "assets/art-23.webp",
+    "accent": "#ff70bf",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "240 GSM \u00b7 100% cotton \u00b7 oversized",
+    "category": "tees",
+    "price": 200,
+    "active": true,
+    "position": 22
+  },
+  {
+    "id": "original-23",
+    "name": "BLOOD CATHEDRAL",
+    "image": "assets/art-24.webp",
+    "accent": "#ff70bf",
+    "focus": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "description": "240 GSM \u00b7 100% cotton \u00b7 oversized",
+    "category": "tees",
+    "price": 200,
+    "active": true,
+    "position": 23
+  }
+]

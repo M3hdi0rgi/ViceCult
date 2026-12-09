@@ -1,0 +1,3 @@
+insert into public.media (id,title,url,kind,active,position) values ('ig-Dee74hXNnsp','Fear Inoculum — TOOL','https://www.instagram.com/p/Dee74hXNnsp/','link',true,0) on conflict (id) do nothing;
+insert into public.media (id,title,url,kind,active,position) values ('ig-De77PsmKhMH','Predator custom order','https://www.instagram.com/p/De77PsmKhMH/','link',true,1) on conflict (id) do nothing;
+insert into public.media (id,title,url,kind,active,position) values ('ig-DdM9gZlCqoV','Chaos Cult brand campaign','https://www.instagram.com/p/DdM9gZlCqoV/','link',true,2) on conflict (id) do nothing;
