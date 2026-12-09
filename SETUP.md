@@ -9,3 +9,6 @@ Without configuration the original catalog is shown and admin is disabled. A fai
 
 ## Instagram update
 Run instagram-import.sql after setup.sql to seed three external Cult TV links. Review instagram-review.html from HQ. Candidate products are not published until artwork and price are verified. CDN URLs in the audit may expire. No stories/highlights were supplied.
+
+## Catalog and radio update
+Existing Supabase installations: run catalog-update.sql once. Instagram images are temporary CDN URLs, not verified downloads; replace with permanent uploads in admin. Four ambiguous/custom entries are inactive. Add authorized assets/radio.mp3 before deploying. Autoplay depends on browser permission.
