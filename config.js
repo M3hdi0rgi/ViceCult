@@ -1,1 +1,4 @@
-window.CULT_CONFIG={url:'',anonKey:''}; // Supabase project URL and public anon key ONLY
+window.CULT_CONFIG = {
+    url: 'https://gdvftujteatnvesnjllk.supabase.co',
+    anonKey: 'sb_publishable_pIu7DHtH4f27tp0NZs4kMQ_ops-lug8'
+};
