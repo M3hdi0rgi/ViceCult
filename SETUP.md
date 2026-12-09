@@ -12,3 +12,6 @@ Run instagram-import.sql after setup.sql to seed three external Cult TV links. R
 
 ## Catalog and radio update
 Existing Supabase installations: run catalog-update.sql once. Instagram images are temporary CDN URLs, not verified downloads; replace with permanent uploads in admin. Four ambiguous/custom entries are inactive. Add authorized assets/radio.mp3 before deploying. Autoplay depends on browser permission.
+
+## UI upgrade
+The utility HUD groups radio, sound, Cult TV and bag. Admin supports manual creation, editing, duplication, publishing, removal and catalog JSON export. Category selection defaults to 200 MAD for tees and 280 MAD for hoodies; prices remain editable. No credentials are bundled. For existing configured deployments preserve your config.js and radio.mp3 when replacing files. No new database migration is needed for this UI update.
