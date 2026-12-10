@@ -162,7 +162,7 @@ html,body{padding:0;height:100%;overflow:hidden}#app,#app.shopping{height:100dvh
 @media(min-width:781px){#app.shopping #fw{bottom:112px}}
 @media(max-width:780px){#app.shopping #fw{flex:0 0 auto;height:clamp(200px,46dvh,520px);min-height:0;max-height:none;grid-template-rows:minmax(0,1fr)}#app.shopping #ttl{display:none}#app.shopping #frame{padding:8px}}
 @media(orientation:landscape) and (max-height:600px) and (pointer:coarse){#app.shopping #fw{height:auto;bottom:var(--bottom);grid-template-rows:minmax(0,1fr) auto}#app.shopping #ttl{display:block;padding:4px 8px}#app.shopping #frame{padding:6px}}
-</style><link rel="stylesheet" href="fitting-room.css"><script src="fitting-assets.js?v=212"></script><script src="fitting-room.js?v=212"></script></head>
+</style></head>
 <body><div id="app">
 <div id="sky"><svg id="city" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice"></svg></div>
 <header id="brand"><img src="assets/v2-original-1.webp" alt="Chaos Cult"><span>VICE CITY / STREETWEAR</span></header><section id="enter"><p>CHAOS CULT · VICE CITY DROP</p><h1>Enter the<br>cult.</h1><button data-a="enter"><span class="k a">×</span> Browse clothing</button></section><aside id="menu">
@@ -244,7 +244,7 @@ fr.addEventListener('pointerdown',e=>sx=e.clientX);
 addEventListener('pointerup',e=>{if(sx!==null&&Math.abs(e.clientX-sx)>40)(mobile()?sel(i+(e.clientX<sx?1:-1)):act.rot());sx=null});
 fr.addEventListener('wheel',e=>{e.preventDefault();e.deltaY<0?act.rt():act.lt()},{passive:false});
 fr.addEventListener('dblclick',()=>{if(mobile())act.prev()});let pinch=0;fr.addEventListener('touchstart',e=>{if(mobile()&&e.touches.length===2){pinch=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);sx=null}},{passive:true});fr.addEventListener('touchmove',e=>{if(pinch&&e.touches.length===2){e.preventDefault();const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);zoom=Math.max(1,Math.min(3,zoom*d/pinch));pinch=d;T()}},{passive:false});fr.addEventListener('touchend',()=>{pinch=0});addEventListener('resize',()=>{syncMobile();T();if(!mobile())$('#app').classList.remove('browsing')});cat=isT(0)?1:0;renderList();setSize(1);hud();sel(0);
-window.initCultFittingRoom?.({items,sizes:SZ,add:(n,z)=>{if(!items[n]||!SZ[z])return;bag.push([n,z]);hud();}});
+
 
 (()=>{const app=document.querySelector('#app'), sky=document.querySelector('#sky');const dept=d=>{app.dataset.dept=d;sky.classList.remove('travel');requestAnimationFrame(()=>sky.classList.add('travel'))};for(const [key,d] of [['hoodies','hoodies'],['tees','tees'],['enter','hoodies']]){const old=act[key];act[key]=function(...args){old.apply(this,args);dept(key==='enter'?'store':d)}}const back=act.back;act.back=function(...args){back.apply(this,args);if(!app.classList.contains('shopping'))dept('home')};})();
 
