@@ -1,0 +1,7 @@
+#app #sky,#app[data-dept] #sky{background:#100916!important;overflow:hidden;animation:none!important;transform:none!important}
+.vc-scene{position:absolute;inset:0;background-position:center;background-size:cover;opacity:0;transition:opacity 1.2s ease;pointer-events:none}
+.vc-scene.active{opacity:1}.vc-scene:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#09040c88,transparent 75%),linear-gradient(0deg,#09040c99,transparent 45%)}
+#list li{transition:background .18s,box-shadow .18s,border-color .18s}#list li.on{box-shadow:inset 3px 0 var(--a),inset 0 0 24px #ffffff12}
+#bar button,#mobileShop button,#enter button{transition:scale .12s,filter .18s}#bar button:active,#mobileShop button:active,#enter button:active{scale:.96;filter:brightness(1.25)}
+#prev #previewClose{touch-action:manipulation!important;pointer-events:auto!important}
+@media(prefers-reduced-motion:reduce){.vc-scene,#list li,#bar button,#mobileShop button,#enter button{transition:none!important;animation:none!important}}
