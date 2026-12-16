@@ -5,8 +5,8 @@
 <meta name="robots" content="noindex,nofollow"><link rel="canonical" href="https://chaoscult.vercel.app/"><meta name="theme-color" content="#09090a">
 <title>CHAOS CULT® — Streetwear from Casablanca</title>
 <meta name="description" content="Shop original graphic hoodies and T-shirts from Chaos Cult, Casablanca. Explore the latest drops and order via WhatsApp.">
-<link rel="preload" href="metal-art/chrome-sigil.webp" as="image"><link rel="icon" href="assets/v2-original-1.webp"><link rel="stylesheet" href="storefront.css?v=3"><link rel="stylesheet" href="liquid-metal.css?v=3">
-<script src="config.js" defer></script><script src="store-data.js" defer></script><script src="demo-catalog.js" defer></script><script src="latest-drop.js" defer></script><script src="storefront.js?v=4" defer></script><script src="liquid-metal.js?v=2" defer></script>
+<link rel="icon" href="assets/v2-original-1.webp"><link rel="stylesheet" href="storefront.css?v=3"><link rel="stylesheet" href="acid-reality.css?v=4">
+<script src="config.js" defer></script><script src="store-data.js" defer></script><script src="demo-catalog.js" defer></script><script src="latest-drop.js" defer></script><script src="storefront.js?v=4" defer></script><link rel="stylesheet" href="v4-build/v4.css"><script type="module" src="v4-build/v4.js"></script>
 </head>
 <body>
 <div class="preview-strip"><span>FREE DELIVERY IN CASABLANCA</span><a href="https://www.instagram.com/chaoscult212/" target="_blank" rel="noopener">Instagram ↗</a></div>
@@ -16,10 +16,11 @@
   <div class="header-actions"><button id="searchOpen" class="icon-button" title="Search products" aria-label="Search products"><span class="search-icon"></span><span class="header-label">Search</span></button><button id="bagOpen" class="bag-button" aria-label="Open shopping bag">BAG <span id="bagCount">0</span></button><button id="mobileNav" class="icon-button menu-button" aria-label="Toggle menu" aria-expanded="false"><span>☰</span></button></div>
 </header>
 <main>
+  <div class="acid-stage" id="acidStage"><div id="shaderMount" class="shader-mount" aria-hidden="true"></div>
   <section class="hero" aria-labelledby="heroTitle">
-    <div class="hero-copy"><div class="chrome-logo-stage"><img class="glass-sculpture" src="metal-art/chrome-sigil.webp" alt="" aria-hidden="true" width="1080" height="550"><img class="chrome-logo" src="assets/v2-original-1.webp" alt="Chaos Cult" width="280" height="100"></div><div class="hero-kicker"><span></span> CHAOS CULT / LATEST DROP</div>
-      <h1 id="heroTitle">SENSORY<br><em>RELICS.</em></h1>
-      <p>Liquid chrome. Altered senses. Ten graphic hoodies shaped by underground culture.</p>
+    <div class="hero-copy"><div class="chrome-logo-stage"><img class="chrome-logo" src="assets/v2-original-1.webp" alt="Chaos Cult" width="280" height="100"></div><div class="hero-kicker"><span></span> SENSORY RELICS / LATEST DROP</div>
+      <h1 id="heroTitle">TRANSCEND<br>THE FORM.</h1>
+      <p>Liquid chrome. Altered senses. Original graphic streetwear from Casablanca.</p>
       <div class="hero-actions"><button class="primary" data-shop="new">Explore the drop <span>↗</span></button><button class="text-link light" data-shop="all">Shop all clothing <span>→</span></button></div>
       <div class="hero-samples" aria-label="Featured designs">
         <button class="hero-sample active" data-hero="sensory-hypnosis"><span style="--swatch:#c2e747"></span>Hypnosis</button>
@@ -27,8 +28,14 @@
         <button class="hero-sample" data-hero="sensory-euphoria"><span style="--swatch:#a66cf4"></span>Euphoria</button>
       </div>
     </div>
-    <div class="hero-visual"><div class="hero-image"><img id="heroImage" src="assets/drops/sensory-relics/hypnosis.webp" alt="Hypnosis — original front and back mockup" fetchpriority="high"></div><button class="hero-product" data-product="sensory-hypnosis"><span id="heroProductName">HYPNOSIS</span><span class="hero-price">280 MAD <b>↗</b></span></button><img class="acid-drip-art" src="metal-art/acid-drip.webp" alt="" aria-hidden="true" width="1200" height="250"></div>
+    <div class="hero-visual"><div class="hero-image"><img id="heroImage" src="assets/drops/sensory-relics/hypnosis.webp" alt="Hypnosis — original front and back mockup" fetchpriority="high"></div><button class="hero-product" data-product="sensory-hypnosis"><span id="heroProductName">HYPNOSIS</span><span class="hero-price">280 MAD <b>↗</b></span></button></div>
   </section>
+  <section class="featured-exhibition" aria-labelledby="featuredTitle">
+    <div class="exhibition-title"><div></div><h2 id="featuredTitle">SENSORY RELICS</h2><div></div></div>
+    <div id="featureMount"></div>
+    <button class="text-link light exhibition-view" data-shop="new">View the complete drop ↗</button>
+  </section>
+  </div>
   <div class="service-bar"><span><i>✦</i> Designed in Casablanca</span><span><i>✦</i> Original Chaos Cult artwork</span><span><i>✦</i> Free delivery in Casablanca</span></div>
   <section class="shop-section" id="shop" aria-labelledby="shopHeading">
     <div class="section-heading"><div><p class="eyebrow">LATEST COLLECTION</p><h2 id="shopHeading">Sensory Relics.</h2></div><button class="text-link" data-shop="all">View all clothing <span>↗</span></button></div>
@@ -36,7 +43,7 @@
     <div class="results-line"><span id="resultCount" aria-live="polite">Loading catalogue…</span><button id="clear" hidden>Clear search ×</button></div>
     <div class="product-grid" id="productGrid" aria-live="polite"></div><div class="more-wrap"><button class="outline" id="loadMore" hidden>Show more designs <span>↓</span></button></div>
   </section>
-  <section class="collection-section" id="collections" aria-labelledby="collectionHeading"><div class="section-heading"><div><p class="eyebrow">ENTER THE CULT</p><h2 id="collectionHeading">Explore the collections.</h2></div></div><div class="collection-grid">
+  <section class="collection-section" id="collections" aria-labelledby="collectionHeading"><div class="section-heading"><div><p class="eyebrow">ENTER THE CULT</p><h2 id="collectionHeading">Explore the collections.</h2></div></div><div id="collectionOrbit"></div><div class="collection-grid">
     <button class="collection-tile sensory" data-collection="sensory"><img src="assets/drops/sensory-relics/euphoria.webp" alt="Euphoria front and back hoodie mockup" loading="lazy"><span><small>10 DESIGNS</small><strong>Sensory<br>Relics</strong><b>Explore ↗</b></span></button>
     <button class="collection-tile" data-collection="architecture"><img src="assets/drops/inner-temple.webp" alt="The Inner Temple front and back hoodie mockup" loading="lazy"><span><small>5 DESIGNS</small><strong>Architecture<br>of the Soul</strong><b>Explore ↗</b></span></button>
     <button class="collection-tile artifacts" data-collection="artifacts"><img src="assets/drops/prism-of-existence.webp" alt="Prism of Existence front and back hoodie mockup" loading="lazy"><span><small>5 DESIGNS</small><strong>Artifacts of<br>Consciousness</strong><b>Explore ↗</b></span></button>

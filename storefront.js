@@ -34,6 +34,8 @@
     setHero(heroId);
     const cover=byId.get('ego-awakening');image($('beyondCover'),cover?.image,cover?.name||'Beyond Perception');
     renderGrid();renderBag();
+    window.CC_CATALOG=products;
+    if(typeof window.dispatchEvent==='function' && typeof CustomEvent==='function')window.dispatchEvent(new CustomEvent('cc:catalog',{detail:products}));
   }
   function setHero(id){const p=byId.get(id);if(!p)return;heroId=id;image($('heroImage'),p.image,p.name+' original front and back mockup');$('heroProductName').textContent=p.name.toUpperCase();document.querySelector('.hero-product').dataset.product=p.id;document.querySelector('.hero-price').firstChild.textContent=money(p.price)+' ';document.querySelectorAll('[data-hero]').forEach(b=>{b.classList.toggle('active',b.dataset.hero===id);b.setAttribute('aria-pressed',String(b.dataset.hero===id));});}
   function sortedRows(){

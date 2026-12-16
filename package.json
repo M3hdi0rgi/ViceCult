@@ -1,0 +1,1 @@
+{"name":"chaos-cult-acid-reality","version":"4.0.0","private":true,"type":"module","scripts":{"build":"node v4/build.mjs","test":"node test-storefront-production.cjs","dev":"vite --host 0.0.0.0"},"dependencies":{"react":"19.2.3","react-dom":"19.2.3","gsap":"3.13.0"},"devDependencies":{"vite":"6.4.1"}}
