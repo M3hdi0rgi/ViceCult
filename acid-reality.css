@@ -55,3 +55,23 @@ dialog{color:#e8ece8!important;background:#141719!important;border:1px solid #b4
 @media(min-width:761px){.hero{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}.hero-visual{margin-right:clamp(0px,1.8vw,24px)}.hero-image{--hero-height:clamp(340px,31vw,455px)}}
 @media(max-width:760px){.hero-visual{justify-self:center}.hero-image{--hero-height:clamp(330px,95vw,450px)}.hero-views button{min-height:40px}.exhibition-grid{display:grid;grid-template-columns:repeat(3,minmax(155px,1fr));gap:11px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:3px 1px 10px}.exhibit-wrap{scroll-snap-align:start}.exhibit-meta{font-size:11px}.exhibit-meta span{font-size:10px}.hero-actions{gap:9px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){.cta-glare .glare-hover__glare,.exhibit-glare .glare-hover__glare{display:none}}
+
+/* V4.2 — instant catalogue + decoded chrome film; no runtime WebGL. */
+.shader-mount{background:#08090a url('v4-media/chrome-desktop.webp') center/100% 100% no-repeat}
+#chromeFilm{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none;opacity:0;transition:opacity .3s linear}
+#chromeFilm.is-playing{opacity:1}
+.site-header{backdrop-filter:none;background:linear-gradient(150deg,#252a2c,#0c0e10 38%,#121416) padding-box,var(--metal-edge) border-box;}
+.hero-sample{backdrop-filter:none;background:#141719ef}
+.hero-visual{animation:none}
+.chrome-logo-stage::after,.primary::after{animation:none}
+.primary{transition:transform .17s ease,box-shadow .17s ease}
+#heroActions .primary::after{background:linear-gradient(110deg,transparent 29%,#fff8 48%,transparent 66%);background-size:100% 100%;opacity:0;transform:translateX(-100%);transition:transform .65s ease,opacity .2s}
+#heroActions .primary:hover::after,#heroActions .primary:focus-visible::after{opacity:1;transform:translateX(100%)}
+.exhibit-card{position:relative;isolation:isolate}
+.exhibit-card::after{content:'';position:absolute;inset:0;border-radius:inherit;padding:2px;background:linear-gradient(110deg,transparent 18%,#f0ffd5 44%,#c4a0ff 51%,transparent 75%);background-size:220% 100%;background-position:180% 0;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;opacity:0;pointer-events:none;transition:background-position .65s ease,opacity .25s ease}
+.exhibit-card:hover::after,.exhibit-card:focus-visible::after{background-position:-30% 0;opacity:.85}
+#collectionOrbit[hidden]{display:none}
+.orbit-toggle{margin:0 0 18px;min-height:42px}
+dialog::backdrop{backdrop-filter:none}
+@media(max-width:760px){.shader-mount{background-image:url('v4-media/chrome-mobile.webp')}.hero-copy{position:relative;isolation:isolate}.hero-copy::before{content:'';position:absolute;z-index:-1;inset:-20px -19px -10px;background:radial-gradient(ellipse at 42% 45%,#0009,transparent 76%);pointer-events:none}}
+@media(prefers-reduced-motion:reduce){#chromeFilm{display:none}.exhibit-card::after,#heroActions .primary::after{display:none}.primary{transform:none!important}}

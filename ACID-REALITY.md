@@ -13,3 +13,9 @@ Based on liquid-metal-demo, with catalogue and ordering logic preserved.
 - React Bits Magnet on the primary CTA and GlareHover on CTA/featured frames (reflections never overlap the product photograph).
 - Mobile featured rail scrolls horizontally, while the page itself fits the viewport.
 - Desktop and mobile browser checks cover view selection, product switching, size selection, cart and order summary.
+
+## V4.2 — performance mode
+- Offline-rendered loops from the V4.1 LiquidChrome shader (desktop and mobile), with sharp WebP first-frame posters. Browser uses video decoding instead of running the multi-pass WebGL shader.
+- No initial React, GSAP or WebGL runtime. Featured cards render natively with the existing catalogue; hover and magnet effects are adaptive CSS/transform interactions. React Bits CircularCarousel is opt-in via Explore in 3D, with autoplay disabled.
+- Media starts after initial load/idle and pauses during scrolling, when dialogs open, when offscreen or in a hidden tab. Slow connections, data saver and reduced motion keep the static poster.
+- All original product files and purchase flow remain unchanged.

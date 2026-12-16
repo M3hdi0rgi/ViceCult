@@ -33,7 +33,7 @@
     if(!byId.has(heroId)){const first=latest.find(p=>byId.has(p.id))||products[0];if(first)heroId=first.id;}
     setHero(heroId);
     const cover=byId.get('ego-awakening');image($('beyondCover'),cover?.image,cover?.name||'Beyond Perception');
-    renderGrid();renderBag();
+    renderGrid();renderBag();renderFeatured();
     window.CC_CATALOG=products;
     if(typeof window.dispatchEvent==='function' && typeof CustomEvent==='function')window.dispatchEvent(new CustomEvent('cc:catalog',{detail:products}));
   }
@@ -52,6 +52,24 @@
     const recent=(a,b)=>{const ia=featuredIds.indexOf(a.id),ib=featuredIds.indexOf(b.id);if(ia!==-1||ib!==-1){if(ia===-1)return 1;if(ib===-1)return -1;return ia-ib}return Number(b.position||0)-Number(a.position||0)};
     rows.sort(sort==='price-low'?(a,b)=>Number(a.price)-Number(b.price)||recent(a,b):sort==='price-high'?(a,b)=>Number(b.price)-Number(a.price)||recent(a,b):sort==='name'?(a,b)=>a.name.localeCompare(b.name):recent);
     return rows;
+  }
+  // Native featured cards appear immediately; the React motion bundle is optional.
+  function renderFeatured(){
+    const mount=$('featureMount');if(!mount)return;
+    const rail=node('div','exhibition-grid');
+    for(const id of ['sensory-hypnosis','sensory-venom','sensory-euphoria']){
+      const p=byId.get(id);if(!p)continue;
+      const wrap=node('div','exhibit-wrap'),button=node('button','exhibit-card');
+      button.type='button';button.dataset.product=p.id;button.setAttribute('aria-label','View '+p.name);
+      button.style.setProperty('--product-accent',p.accent||'#b9ef42');
+      const photo=node('span','exhibit-photo'+(p.splitMockup?' is-split':'')),artwork=node('span','exhibit-artwork'),img=node('img');
+      img.loading='lazy';img.decoding='async';image(img,p.image,p.name+(p.splitMockup?' original back mockup':' original mockup'));
+      artwork.append(img);photo.append(artwork);
+      const meta=node('span','exhibit-meta'),price=node('span','',money(p.price)+' ');
+      price.append(node('b','','↗'));meta.append(node('strong','',p.name),price);
+      button.append(photo,meta);wrap.append(button);rail.append(wrap);
+    }
+    mount.replaceChildren(rail);
   }
   function makeCard(p){
     const card=node('article','product-card'),media=node('button','product-media'),img=node('img'),plus=node('span','quick-add','+');
