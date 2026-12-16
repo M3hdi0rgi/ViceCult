@@ -2,8 +2,10 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const latest=window.DEMO_LATEST_DROP||[];
+  const latestById=new Map(latest.map(p=>[p.id,p]));
+  const orderPhone='212702375950'; // Existing Chaos Cult WhatsApp contact.
   // Keep recovered original Instagram artwork local, even on read-only live catalogue refreshes.
-  const artworkOverrides=new Map((window.DEMO_CATALOG||[]).filter(p=>p.category==='tees'&&(p.image.startsWith('assets/tees/')||(p.id==='vice-expansion-10'&&p.image==='product-10.webp'))).map(p=>[p.id,p.image]));
+  const artworkOverrides=new Map([...(window.DEMO_CATALOG||[]).filter(p=>p.category==='tees'&&(p.image.startsWith('assets/tees/')||(p.id==='vice-expansion-10'&&p.image==='product-10.webp'))),...latest].map(p=>[p.id,p.image]));
   function repairArtwork(data){return (Array.isArray(data)?data:[]).map(p=>p&&artworkOverrides.has(p.id)?{...p,image:artworkOverrides.get(p.id)}:p)}
   const collections = {
     sensory:{title:'Sensory Relics',ids:latest.map(p=>p.id)},
@@ -19,13 +21,16 @@
   const image=(el,src,alt)=>{el.alt=alt||'';el.onerror=()=>{el.onerror=null;el.src='media-unavailable.svg'};el.src=src||'media-unavailable.svg';};
   let heroId='sensory-hypnosis';
   let products=[], byId=new Map(), filter='new', query='', sort='new', limit=10, selected=null, size=null, toastTimer;
-  let bag=[];try{const parsed=JSON.parse(localStorage.getItem('chaos-cult-storefront-demo-bag')||'[]');if(Array.isArray(parsed))bag=parsed.filter(x=>x&&typeof x.id==='string'&&typeof x.size==='string'&&Number.isInteger(x.qty)&&x.qty>0&&x.qty<=99)}catch{}
-  function saveBag(){try{localStorage.setItem('chaos-cult-storefront-demo-bag',JSON.stringify(bag))}catch{}}
+  let bag=[];try{const parsed=JSON.parse(localStorage.getItem('chaos-cult-storefront-bag-v1')||'[]');if(Array.isArray(parsed))bag=parsed.filter(x=>x&&typeof x.id==='string'&&typeof x.size==='string'&&Number.isInteger(x.qty)&&x.qty>0&&x.qty<=99)}catch{}
+  function saveBag(){try{localStorage.setItem('chaos-cult-storefront-bag-v1',JSON.stringify(bag))}catch{}}
   function toast(message){clearTimeout(toastTimer);$('toast').textContent=message;$('toast').hidden=false;toastTimer=setTimeout(()=>$('toast').hidden=true,2700)}
   function validProducts(data){return(Array.isArray(data)?data:[]).filter(p=>p&&p.active&&p.id&&p.name&&p.image&&['hoodies','tees'].includes(p.category)&&Number.isFinite(Number(p.price))&&Number(p.price)>0)}
   function setProducts(data){
-    products=validProducts([...new Map([...validProducts(repairArtwork(data)),...latest].map(p=>[p.id,p])).values()]);byId=new Map(products.map(p=>[p.id,p]));
+    const rows=new Map(latest.map(p=>[p.id,p]));
+    for(const p of repairArtwork(data)){if(p&&p.id)rows.set(p.id,{...(latestById.get(p.id)||{}),...p});}
+    products=validProducts([...rows.values()]);byId=new Map(products.map(p=>[p.id,p]));
     bag=bag.filter(x=>byId.has(x.id));saveBag();
+    if(!byId.has(heroId)){const first=latest.find(p=>byId.has(p.id))||products[0];if(first)heroId=first.id;}
     setHero(heroId);
     const cover=byId.get('ego-awakening');image($('beyondCover'),cover?.image,cover?.name||'Beyond Perception');
     renderGrid();renderBag();
@@ -82,8 +87,8 @@
   }
   function changeBag(action,id,s){const index=bag.findIndex(x=>x.id===id&&x.size===s);if(index<0)return;const x=bag[index];if(action==='remove'||(action==='minus'&&x.qty<=1))bag.splice(index,1);else if(action==='minus')x.qty--;else if(action==='plus')x.qty=Math.min(99,x.qty+1);saveBag();renderBag()}
   function orderSummary(){
-    const lines=['CHAOS CULT — DEMO ORDER'];let total=0;for(const x of bag){const p=byId.get(x.id);if(!p)continue;const cost=Number(p.price)*x.qty;total+=cost;lines.push(x.qty+' × '+p.name+' / '+x.size+' / '+money(cost))}
-    lines.push('Subtotal: '+money(total),'Demo only — no order placed.');return lines.join('\n')
+    const lines=['Hello Chaos Cult! I would like to order:'];let total=0;for(const x of bag){const p=byId.get(x.id);if(!p)continue;const cost=Number(p.price)*x.qty;total+=cost;lines.push(x.qty+' × '+p.name+' / '+x.size+' / '+money(cost))}
+    lines.push('Subtotal: '+money(total),'Please confirm size availability, delivery and final total.');return lines.join('\n')
   }
   document.addEventListener('click',e=>{
     const b=e.target.closest('button');if(!b)return;
@@ -102,11 +107,12 @@
   $('bagOpen').addEventListener('click',()=>{renderBag();$('bagDialog').showModal()});
   $('bagClose').addEventListener('click',()=>$('bagDialog').close());
   $('continueShopping').addEventListener('click',()=>$('bagDialog').close());
-  $('reviewOrder').addEventListener('click',()=>{if(!bag.length)return;$('orderText').textContent=orderSummary();$('bagDialog').close();$('orderDialog').showModal()});
+  $('reviewOrder').addEventListener('click',()=>{if(!bag.length)return;$('orderText').textContent=orderSummary();$('sendOrder').disabled=false;$('bagDialog').close();$('orderDialog').showModal()});
+  $('sendOrder').addEventListener('click',()=>{if(!bag.length)return;window.open('https://wa.me/'+orderPhone+'?text='+encodeURIComponent(orderSummary()),'_blank','noopener,noreferrer');});
   $('orderClose').addEventListener('click',()=>$('orderDialog').close());
   $('copyOrder').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(orderSummary());toast('Order summary copied')}catch{const r=document.createRange();r.selectNodeContents($('orderText'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);toast('Select and copy the order summary')}});
   for(const id of ['productDialog','bagDialog','orderDialog','zoomDialog']){const d=$(id);d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()})}
   const snapshot=window.DEMO_CATALOG||[];setProducts(snapshot);
-  // Read-only catalogue connection; the demo never modifies the production database.
-  if(window.CC?.read)CC.read('products',snapshot).then(data=>{if(validProducts(repairArtwork(data)).length)setProducts(data)}).catch(()=>{});
+  // Read-only catalogue; orders are requested directly via WhatsApp. No stock or order writes.
+  if(window.CC?.read)CC.read('products',snapshot).then(data=>{if(Array.isArray(data))setProducts(data)}).catch(()=>{});
 })();

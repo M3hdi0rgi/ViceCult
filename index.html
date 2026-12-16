@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#09090a">
-<title>CHAOS CULT — Streetwear Storefront Demo</title>
-<meta name="description" content="Explore Chaos Cult’s original graphic hoodies and tees. A modern streetwear storefront concept.">
-<link rel="icon" href="assets/v2-original-1.webp"><link rel="stylesheet" href="storefront.css?v=2">
-<script src="config.js" defer></script><script src="store-data.js" defer></script><script src="demo-catalog.js" defer></script><script src="latest-drop.js" defer></script><script src="storefront.js?v=2" defer></script>
+<meta name="robots" content="index,follow"><link rel="canonical" href="https://chaoscult.vercel.app/"><meta name="theme-color" content="#09090a">
+<title>CHAOS CULT® — Streetwear from Casablanca</title>
+<meta name="description" content="Shop original graphic hoodies and T-shirts from Chaos Cult, Casablanca. Explore the latest drops and order via WhatsApp.">
+<link rel="icon" href="assets/v2-original-1.webp"><link rel="stylesheet" href="storefront.css?v=3">
+<script src="config.js" defer></script><script src="store-data.js" defer></script><script src="demo-catalog.js" defer></script><script src="latest-drop.js" defer></script><script src="storefront.js?v=3" defer></script>
 </head>
 <body>
-<div class="preview-strip"><span>STOREFRONT DEMO</span><a href="https://vicecult.vercel.app/" target="_blank" rel="noopener">Original store ↗</a></div>
+<div class="preview-strip"><span>FREE DELIVERY IN CASABLANCA</span><a href="https://www.instagram.com/chaoscult212/" target="_blank" rel="noopener">Instagram ↗</a></div>
 <header class="site-header">
   <a class="brand" href="#" aria-label="Chaos Cult home"><img src="assets/v2-original-1.webp" alt="Chaos Cult"></a>
   <nav class="main-nav" aria-label="Main navigation"><button data-shop="new">New drop</button><button data-shop="hoodies">Hoodies</button><button data-shop="tees">T-shirts</button><button data-shop="all">Shop all</button></nav>
@@ -44,11 +44,11 @@
   </div></section>
   <section class="bottom-banner"><img src="assets/v2-original-1.webp" alt="Chaos Cult"><div><h2>WEAR THE FORBIDDEN.</h2><p>Metal. Streetwear. Underground culture.</p></div><button class="primary" data-shop="all">Discover the catalogue ↗</button></section>
 </main>
-<footer><span>© Chaos Cult · Casablanca, Morocco</span><a href="https://vicecult.vercel.app/" target="_blank" rel="noopener">Original ViceCult store ↗</a><span>Demo — no orders are submitted.</span></footer>
+<footer><span>© Chaos Cult · Casablanca, Morocco</span><a href="https://www.instagram.com/chaoscult212/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://wa.me/212702375950" target="_blank" rel="noopener">Contact / WhatsApp ↗</a></footer>
 <dialog id="productDialog" class="product-dialog" aria-labelledby="productTitle"><button class="close" id="productClose" type="button" aria-label="Close product">×</button><div class="detail-layout"><div class="detail-media"><div id="detailFrame" class="detail-frame"><img id="detailImage" alt=""></div><div id="viewControls" class="view-controls" role="group" aria-label="Mockup view" hidden><button type="button" data-view="both" aria-pressed="true">Both</button><button type="button" data-view="front" aria-pressed="false">Front</button><button type="button" data-view="back" aria-pressed="false">Back</button></div><button id="zoomOpen" class="image-expand" type="button">Full image ↗</button></div><div class="detail-info"><p id="detailCollection" class="eyebrow"></p><h2 id="productTitle"></h2><p id="detailPrice" class="detail-price"></p><p id="detailDescription" class="detail-description"></p><div class="size-header"><strong>Select size</strong><small id="sizeHint">Choose your size</small></div><div id="sizeOptions" class="sizes" role="group" aria-label="Select size"></div><div class="purchase-bar"><button id="addBag" class="primary dark" disabled>Add to bag <span id="addPrice"></span></button><p>Free delivery in Casablanca</p></div></div></div></dialog>
 <dialog id="zoomDialog" class="zoom-dialog" aria-label="Full product mockup"><button id="zoomClose" class="close" aria-label="Close full image">×</button><img id="zoomImage" alt=""></dialog>
-<dialog id="bagDialog" class="bag-dialog" aria-labelledby="bagTitle"><div class="bag-heading"><h2 id="bagTitle">Your bag <span id="bagTitleCount"></span></h2><button class="close-inline" id="bagClose" aria-label="Close bag">×</button></div><div id="bagItems" class="bag-items"></div><div class="bag-bottom"><div class="total"><span>Subtotal</span><strong id="subtotal">0 MAD</strong></div><small>Delivery and final availability confirmed separately.</small><button id="reviewOrder" class="primary dark">Review demo order ↗</button><button id="continueShopping" class="text-link">Continue shopping →</button></div></dialog>
-<dialog id="orderDialog" class="order-dialog" aria-labelledby="orderTitle"><button class="close" id="orderClose" aria-label="Close demo order">×</button><h2 id="orderTitle">Order preview</h2><p>This is a demo. No order will be sent or payment collected.</p><pre id="orderText"></pre><button id="copyOrder" class="primary dark">Copy order summary</button><a class="text-link" href="https://vicecult.vercel.app/" target="_blank" rel="noopener">Visit the original store ↗</a></dialog>
+<dialog id="bagDialog" class="bag-dialog" aria-labelledby="bagTitle"><div class="bag-heading"><h2 id="bagTitle">Your bag <span id="bagTitleCount"></span></h2><button class="close-inline" id="bagClose" aria-label="Close bag">×</button></div><div id="bagItems" class="bag-items"></div><div class="bag-bottom"><div class="total"><span>Subtotal</span><strong id="subtotal">0 MAD</strong></div><small>Delivery and final availability confirmed separately.</small><button id="reviewOrder" class="primary dark">Review order ↗</button><button id="continueShopping" class="text-link">Continue shopping →</button></div></dialog>
+<dialog id="orderDialog" class="order-dialog" aria-labelledby="orderTitle"><button class="close" id="orderClose" aria-label="Close order">×</button><h2 id="orderTitle">Order preview</h2><p>Review your items, then send your request to Chaos Cult via WhatsApp. We will confirm size availability, delivery and payment with you.</p><pre id="orderText"></pre><button id="sendOrder" class="primary dark" disabled>Order via WhatsApp ↗</button><button id="copyOrder" class="text-link">Copy order summary</button></dialog>
 <div id="toast" role="status" aria-live="polite" hidden></div>
 </body>
 </html>
