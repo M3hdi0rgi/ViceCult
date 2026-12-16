@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="index,follow"><link rel="canonical" href="https://chaoscult.vercel.app/"><meta name="theme-color" content="#09090a">
+<meta name="robots" content="noindex,nofollow"><link rel="canonical" href="https://chaoscult.vercel.app/"><meta name="theme-color" content="#09090a">
 <title>CHAOS CULT® — Streetwear from Casablanca</title>
 <meta name="description" content="Shop original graphic hoodies and T-shirts from Chaos Cult, Casablanca. Explore the latest drops and order via WhatsApp.">
-<link rel="icon" href="assets/v2-original-1.webp"><link rel="stylesheet" href="storefront.css?v=3">
-<script src="config.js" defer></script><script src="store-data.js" defer></script><script src="demo-catalog.js" defer></script><script src="latest-drop.js" defer></script><script src="storefront.js?v=3" defer></script>
+<link rel="icon" href="assets/v2-original-1.webp"><link rel="stylesheet" href="storefront.css?v=3"><link rel="stylesheet" href="liquid-metal.css?v=1">
+<script src="config.js" defer></script><script src="store-data.js" defer></script><script src="demo-catalog.js" defer></script><script src="latest-drop.js" defer></script><script src="storefront.js?v=3" defer></script><script src="liquid-metal.js?v=1" defer></script>
 </head>
 <body>
 <div class="preview-strip"><span>FREE DELIVERY IN CASABLANCA</span><a href="https://www.instagram.com/chaoscult212/" target="_blank" rel="noopener">Instagram ↗</a></div>
@@ -17,7 +17,7 @@
 </header>
 <main>
   <section class="hero" aria-labelledby="heroTitle">
-    <div class="hero-copy"><div class="hero-kicker"><span></span> CHAOS CULT / LATEST DROP</div>
+    <div class="hero-copy"><div class="chrome-logo-stage"><svg class="chrome-logo-fallback" viewBox="0 0 460 124" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M12 60C35 15 114 29 154 9S205 24 230 14 281 0 311 19 391 11 445 62C421 100 355 103 309 112S255 98 230 114 161 113 124 104 35 111 12 60Z" fill="none" stroke="#42444a" stroke-width="7"/><path d="M12 60C35 15 114 29 154 9S205 24 230 14 281 0 311 19 391 11 445 62C421 100 355 103 309 112S255 98 230 114 161 113 124 104 35 111 12 60Z" fill="none" stroke="#cbd0d5" stroke-width="1.2"/></svg><canvas id="mercuryCanvas" aria-hidden="true"></canvas><img class="chrome-logo" src="assets/v2-original-1.webp" alt="Chaos Cult" width="280" height="100"></div><div class="hero-kicker"><span></span> CHAOS CULT / LATEST DROP</div>
       <h1 id="heroTitle">SENSORY<br><em>RELICS.</em></h1>
       <p>Liquid chrome. Altered senses. Ten graphic hoodies shaped by underground culture.</p>
       <div class="hero-actions"><button class="primary" data-shop="new">Explore the drop <span>↗</span></button><button class="text-link light" data-shop="all">Shop all clothing <span>→</span></button></div>
@@ -49,6 +49,7 @@
 <dialog id="zoomDialog" class="zoom-dialog" aria-label="Full product mockup"><button id="zoomClose" class="close" aria-label="Close full image">×</button><img id="zoomImage" alt=""></dialog>
 <dialog id="bagDialog" class="bag-dialog" aria-labelledby="bagTitle"><div class="bag-heading"><h2 id="bagTitle">Your bag <span id="bagTitleCount"></span></h2><button class="close-inline" id="bagClose" aria-label="Close bag">×</button></div><div id="bagItems" class="bag-items"></div><div class="bag-bottom"><div class="total"><span>Subtotal</span><strong id="subtotal">0 MAD</strong></div><small>Delivery and final availability confirmed separately.</small><button id="reviewOrder" class="primary dark">Review order ↗</button><button id="continueShopping" class="text-link">Continue shopping →</button></div></dialog>
 <dialog id="orderDialog" class="order-dialog" aria-labelledby="orderTitle"><button class="close" id="orderClose" aria-label="Close order">×</button><h2 id="orderTitle">Order preview</h2><p>Review your items, then send your request to Chaos Cult via WhatsApp. We will confirm size availability, delivery and payment with you.</p><pre id="orderText"></pre><button id="sendOrder" class="primary dark" disabled>Order via WhatsApp ↗</button><button id="copyOrder" class="text-link">Copy order summary</button></dialog>
-<div id="toast" role="status" aria-live="polite" hidden></div>
+<div class="metal-page-transition" aria-hidden="true"></div><div id="toast" role="status" aria-live="polite" hidden></div>
 </body>
 </html>
+
