@@ -291,7 +291,7 @@ window.DEMO_CATALOG = [
   {
     "id": "ig-product-DdsG8aZCtTC",
     "name": "Celestial Order",
-    "image": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-15/823153309_18101707148161457_6690831171945660918_n.webp?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5MzU5NjczODEwMTAzMTIyMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=DeWEFpsgv4sQ7kNvwGQP4l0&_nc_oc=AdobqIybxZIl2fgX_FlPh-3ghJAykKPi1CL2Nt1XYu1yoBbLZM51FXKcf-zxdhY6E0uSlET6a5aoqKQjFFVqvJjp&_nc_zt=23&_nc_ht=scontent-cdg4-1.cdninstagram.com&_nc_gid=kLyYCHrSCTDcXXnHAoxK7g&_nc_ss=70b8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQVj728O_Grr_ohS1Ly4FSTK3eB5FBXIrfOwzxrd5Ptlbw&oe=6B1FB172",
+    "image": "assets/tees/celestial-order.webp",
     "description": "CELESTIAL ORDER\r\nTwelve signs. One cycle. No escape.\r\nA collision of zodiac symbolism, tarot and sacred ornament.\r\n\r\nCHAOS CULTÂ®\r\nOversized â€¢ 240 GSM cotton\r\nM / L â€” 200 MAD\r\nFree delivery CasablancaðŸ‡²ðŸ‡¦",
     "category": "tees",
     "price": 200,
@@ -308,7 +308,7 @@ window.DEMO_CATALOG = [
   {
     "id": "ig-product-DdNGYavirAk",
     "name": "Fallen Moon",
-    "image": "https://scontent-cdg4-1.cdninstagram.com/v/t51.82787-15/807843622_18098591201161457_3313774624546559868_n.webp?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4NDg2ODMyODI4NTU3Njg0MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fOCJ9&_nc_ohc=UwAnOmNYmC4Q7kNvwGmqWHR&_nc_oc=Adp-k6QaLJQtld9lQw-S45RKRfFooAjRyY2ggR1ZcIwEMTDC5houbpO1UdoA1uwjBVRU-3fhfj5ie-6WpMR1KpiE&_nc_zt=23&_nc_ht=scontent-cdg4-1.cdninstagram.com&_nc_gid=g7h08_jP10bY9b9RqhAzlg&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUQ24CVu6UlaPOuJiaKE5wnp-Zyzcc5LyDYTS8pXv7YEQ&oe=6B1F9013",
+    "image": "assets/tees/fallen-moon.webp",
     "description": "**FALLEN MOON â€” CC 002**\r\n\r\nNot every fallen angel seeks redemption.\r\n\r\nCold chrome, lunar darkness and wings forged beneath a dying moon.\r\n\r\nâ€¢ Premium 220 GSM cotton\r\nâ€¢ Oversized silhouette\r\nâ€¢ High-definition graphic print\r\nâ€¢ Limited Drop 001 release\r\nâ€¢ Designed in Casablanca ðŸ‡²ðŸ‡¦\r\n\r\n**ART WEARS REBELLION.**\r\n\r\n#ChaosCult #FallenMoon #MoroccanStreetwear #Casablanca #tshirt",
     "category": "tees",
     "price": 200,
@@ -325,7 +325,7 @@ window.DEMO_CATALOG = [
   {
     "id": "ig-product-DdR_Yhpq_My",
     "name": "Anubis Oracle",
-    "image": "https://instagram.fmxp6-1.fna.fbcdn.net/v/t51.82787-15/811170303_18099245924161457_6377094815442525564_n.webp?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4NjI0NTkwNzUyOTg1NTc5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=aBZ_01Qbyn4Q7kNvwFXwRlY&_nc_oc=AdqS5MS8BMjnS_gUz1Colh5o5xZSc3ryOpkms0_NP5o_-mpjolnzBC4D725guIoaHTgIBDIxezG26iu0DbcTZvoO&_nc_zt=23&_nc_ht=instagram.fmxp6-1.fna&_nc_gid=6y9qw0MGnUVyrKwVP5BFqw&_nc_ss=70389&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUXgeU6dXQ4rXOJ4-W65SWNoNEHv5iMwx3g0LBOUNePmw&oe=6B1F8DE8",
+    "image": "assets/tees/anubis-oracle.webp",
     "description": "ANUBIS ORACLE â€” CC 006\r\n\r\nEvery soul meets the scales.\r\n\r\nAnubis stands between worldsâ€”the silent judge, guardian of the dead and keeper of the final passage.\r\n\r\nâ€¢ Premium 220 GSM cotton\r\nâ€¢ Oversized silhouette\r\nâ€¢ Front and back DTF print\r\nâ€¢ Only 3 pieces available\r\nâ€¢ Designed in Casablanca ðŸ‡²ðŸ‡¦\r\n\r\n**DROP 002 â€” EGYPTIAN ORACLES**\r\n\r\nThe heart reveals everything.\r\n**Enter the Cult.**\r\n\r\n#ChaosCult #AnubisOracle #Drop002 #MoroccanStreetwear #Casablanca",
     "category": "tees",
     "price": 200,
@@ -342,7 +342,7 @@ window.DEMO_CATALOG = [
   {
     "id": "ig-product-DdNFB0pCg1z",
     "name": "Duality Gate",
-    "image": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/807949627_18098589728161457_1056897662359010227_n.webp?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4NDg2MDg5NDIyNTY0MzMxOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fOF42ZSJ9&_nc_ohc=kDI-7dTLj9wQ7kNvwFmfVMP&_nc_oc=AdpeO1pUDmj0HF9_7s6j35114FsWVtWiDtuw7-IZXUGaJUtQkBZG3jzMb7yaecwN1abnS7YM10cGcQmthG8gNSj5&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=RBabzp9YhR0aaAlMFfbJ7A&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQVHDiIrBWS1TS4UyftP5jBtqiXsGoQMSfP6U-RJ7Dd5SA&oe=6B1F9C85",
+    "image": "assets/tees/duality-gate.webp",
     "description": "**DUALITY GATE â€” CC 001**\r\n\r\nBetween light and ruin.\r\nBetween order and chaos.\r\n\r\nThe first piece from **CELESTIAL RUIN**.\r\n\r\nâ€¢ Premium 220 GSM cotton\r\nâ€¢ Oversized silhouette\r\nâ€¢ High-definition graphic print\r\nâ€¢ Limited Drop 001 release\r\nâ€¢ Designed in Casablanca ðŸ‡²ðŸ‡¦\r\n\r\nYou didnâ€™t find the Cult.\r\n**The Cult found you.**\r\n\r\n#ChaosCult #CelestialRuin #MoroccanStreetwear #Casablanca #tshirt",
     "category": "tees",
     "price": 200,
@@ -359,7 +359,7 @@ window.DEMO_CATALOG = [
   {
     "id": "ig-product-DdsHfYXij83",
     "name": "Elemental Man",
-    "image": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/821175916_18101707436161457_8921330793766956153_n.webp?_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5MzU5ODIwMTM0MjY1MTcyNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=uLWfvBEXfu0Q7kNvwHcowe2&_nc_oc=Adqud8BMABIQsTSIbrHzgXBCkBVmuBN-TTvNv7PpIYvG4mMB_n_B0ADtcJWuXRm8Z7k&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=yjh6suRYlne8spP8-aCLiw&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQVBI42vCrIKwrTDju5wH6mX-Mfl18UBxaMteZsY4vIHIA&oe=6B1FAD01",
+    "image": "assets/tees/elemental-man.webp",
     "description": "ELEMENTAL MAN\r\nFlesh between opposing forces.\r\nFire. Water. Earth. Air.\r\nBalance is just controlled chaos.\r\n\r\nCHAOS CULTÂ®\r\nOversized â€¢ 240 GSM cotton\r\nM / L â€” 200 MAD\r\nFree delivery CasablancaðŸ‡²ðŸ‡¦\r\nDM to order.",
     "category": "tees",
     "price": 200,
@@ -376,7 +376,7 @@ window.DEMO_CATALOG = [
   {
     "id": "ig-product-DdR-nGKqxtY",
     "name": "Sekhmet Oracle",
-    "image": "https://instagram.fssz1-1.fna.fbcdn.net/v/t51.82787-15/811266958_18099244643161457_4308956668697596658_n.webp?_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4NjI0MjUxMDc2NDMxNzUyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=-MpgT8VlGPEQ7kNvwEpcetp&_nc_oc=AdpIKk4j5elTtkEFJPGuIIN6zqpI0-nv2Nx1TqfIA2ozsC5T04KTBCQ-3sn5lDPEjko&_nc_zt=23&_nc_ht=instagram.fssz1-1.fna&_nc_gid=xUcqYFXO3s7vjwJDrDHiyQ&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQXzi9vehIfe_E66hsXzsozLzW_I1xlMO96sZxoQPzv3Sg&oe=6B1FA611",
+    "image": "assets/tees/sekhmet-oracle.webp",
     "description": "SEKHMET ORACLE â€” CC 005\r\n\r\nShe carries the fury of the sun.\r\n\r\nA sacred lioness crowned by serpentsâ€”born to protect, destroy and restore the balance.\r\n\r\nâ€¢ Premium 220 GSM cotton\r\nâ€¢ Oversized silhouette\r\nâ€¢ Front and back DTF print\r\nâ€¢ Only 3 pieces available\r\nâ€¢ Designed in Casablanca ðŸ‡²ðŸ‡¦\r\n\r\n**DROP 002 â€” EGYPTIAN ORACLES**\r\n\r\nPower does not ask permission.\r\nIt awakens.\r\n\r\n#ChaosCult #MoroccanStreetwear #Casablanca #LimitedDrop #Tshirt",
     "category": "tees",
     "price": 200,
@@ -393,7 +393,7 @@ window.DEMO_CATALOG = [
   {
     "id": "ig-product-DdUnZSHqRdo",
     "name": "Edo Tensei",
-    "image": "https://instagram.fbio6-1.fna.fbcdn.net/v/t51.82787-15/812315170_18099522788161457_4684976453951398081_n.webp?_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4Njk4NDgzMTM4NjQ1Nzk2MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=mLGtDGT2Yg0Q7kNvwHZHORl&_nc_oc=AdoTwTdvgUAFGBn9RuxDbLTSr2RoBLNIQpBx1XiMkGDpjFZPDIqqrFNjwlpZhUb8sSI&_nc_zt=23&_nc_ht=instagram.fbio6-1.fna&_nc_gid=D0D9TvaqZ24wpmlG5iVsNg&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUlNe43EbQ1rzbqG7swlp_20CFBf2wjCM0QZCuW-rsRxg&oe=6B1FBFD0",
+    "image": "assets/tees/edo-tensei.webp",
     "description": "EDO TENSEI \r\n\r\nChrome, violet, and chaos.\r\n\r\n240 GSM oversized tee.\r\nLimited pieces.\r\nDesigned in Casablanca ðŸ‡²ðŸ‡¦\r\n\r\n#ChaosCult #MoroccanStreetwear",
     "category": "tees",
     "price": 200,
@@ -410,7 +410,7 @@ window.DEMO_CATALOG = [
   {
     "id": "ig-product-DdsHuJPio8A",
     "name": "Beyond the Veil",
-    "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/821570286_18101708162161457_1664155198494619110_n.webp?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5MzYwMDcyNzE2MDg3MzQzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=w8_Xkg3bic4Q7kNvwEjCNVm&_nc_oc=Adq26loDXJB-mpX12A5XG7dp_CJy18jYl7HxmlWVTMG6LtPbkcljjI5jjBzw_Z5-coeDlGX_JuLJ2dHN3JS6t_3k&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=fj1OVMmS2hDaiG3mVNGuBw&_nc_ss=70b8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUvieN-pveYiNyFToGeYwtDeMC5qa0GKK3OrT9taLay3w&oe=6B1FB2D5",
+    "image": "assets/tees/beyond-the-veil.webp",
     "description": "BEYOND THE VEIL\nWhat we see is only the surface.\nPull back the veil. \n\nCHAOS CULTÂ®\nOversized â€¢ 240 GSM cotton\nM / L â€” 200 MAD\nFree delivery ðŸ‡²ðŸ‡¦\nDM to order.",
     "category": "tees",
     "price": 200,
@@ -427,7 +427,7 @@ window.DEMO_CATALOG = [
   {
     "id": "ig-product-DdR-AReqygB",
     "name": "Horus Oracle",
-    "image": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/811267008_18099242348161457_1017362163889199717_n.webp?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4NjIzOTg0Mjg1MTQzMjQ0OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=w7EG9nY-wVoQ7kNvwGipDt_&_nc_oc=AdoLADEJ9O0aFsnoMiRnbfQwC0Dn2BaWMW-k2RYI2pzsWcbnHmCwdbJAllqAMsUfluuzS7pNn1gyopN7b23Nuayu&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_gid=uDqUlaV2cen8mdnavkXziA&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQVn7BQmOKq1B4VaGRxV4_qDNUdEFTZfTGxEM4BwWf3f2g&oe=6B1F95B5",
+    "image": "assets/tees/horus-oracle.webp",
     "description": "HORUS ORACLE â€” CC 004\r\n\r\nThe eye above sees what remains hidden.\r\n\r\nForged in obsidian and ancient gold, Horus rises as the guardian of vision, power and the eternal sky.\r\n\r\nâ€¢ Premium 220 GSM cotton\r\nâ€¢ Oversized silhouette\r\nâ€¢ Front and back DTF print\r\nâ€¢ Only 3 pieces available\r\nâ€¢ Designed in Casablanca ðŸ‡²ðŸ‡¦\r\n\r\nDROP 002 â€” EGYPTIAN ORACLES\r\n\r\nYou didnâ€™t find the Cult.\r\nThe Cult found you.\r\n\r\n#ChaosCult #Horus #MoroccanStreetwear #Casablanca #UndergroundFashion",
     "category": "tees",
     "price": 200,
@@ -461,7 +461,7 @@ window.DEMO_CATALOG = [
   {
     "id": "ig-product-DdNHKFWinzM",
     "name": "Be Not Afraid",
-    "image": "https://instagram.fsyd7-1.fna.fbcdn.net/v/t51.82787-15/807727288_18098592449161457_2756699435301886191_n.webp?_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4NDg3MjMwMTM5ODYyMTIyNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMi5fOCJ9&_nc_ohc=tddoyDlN5M8Q7kNvwHd2vvV&_nc_oc=AdqG9RcwsdHyi2lUusRFgOzrZI4yIAPqq5Oe9vY0eFtrZraelTZY0xEXUyGNi9P6VQ0&_nc_zt=23&_nc_ht=instagram.fsyd7-1.fna&_nc_gid=zJPYL1JM1Mm0k9-A9us9OA&_nc_ss=70789&_nc_ct=FQQlABUILDwVCBUCJQQAAAA&oh=00_AQW9CXA5qQNhQLD2KhJ0bhX4NxUNMscxpEpQcX5_jQnqOw&oe=6B1F93A7",
+    "image": "assets/tees/be-not-afraid.webp",
     "description": "**BE NOT AFRAID â€” CC 003**\r\n\r\nThe divine was never meant to look human.\r\n\r\nA celestial guardian rendered in silver, ancient gold and sacred symmetry.\r\n\r\nâ€¢ Premium 220 GSM cotton\r\nâ€¢ Oversized silhouette\r\nâ€¢ High-definition graphic print\r\nâ€¢ Limited Drop 001 release\r\nâ€¢ Designed in Casablanca ðŸ‡²ðŸ‡¦\r\n\r\n**BE NOT AFRAID. ENTER THE CULT.**\r\n\r\n#ChaosCult #CelestialRuin #BeNotAfraid #MoroccanStreetwear #Casablanca",
     "category": "tees",
     "price": 200,
@@ -563,7 +563,7 @@ window.DEMO_CATALOG = [
   {
     "id": "vice-expansion-10",
     "name": "Azazel",
-    "image": "https://gdvftujteatnvesnjllk.supabase.co/storage/v1/object/public/cult-media/product-10.webp",
+    "image": "product-10.webp",
     "description": "A fallen celestial presence, rendered in dark occult-inspired imagery. A black graphic tee with a distinctly gothic identity.",
     "category": "tees",
     "price": 200,
@@ -799,4 +799,3 @@ window.DEMO_CATALOG = [
     ]
   }
 ];
-

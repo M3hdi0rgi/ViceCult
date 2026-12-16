@@ -2,6 +2,9 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const latest=window.DEMO_LATEST_DROP||[];
+  // Keep recovered original Instagram artwork local, even on read-only live catalogue refreshes.
+  const artworkOverrides=new Map((window.DEMO_CATALOG||[]).filter(p=>p.category==='tees'&&(p.image.startsWith('assets/tees/')||(p.id==='vice-expansion-10'&&p.image==='product-10.webp'))).map(p=>[p.id,p.image]));
+  function repairArtwork(data){return (Array.isArray(data)?data:[]).map(p=>p&&artworkOverrides.has(p.id)?{...p,image:artworkOverrides.get(p.id)}:p)}
   const collections = {
     sensory:{title:'Sensory Relics',ids:latest.map(p=>p.id)},
     architecture:{title:'Architecture of the Soul',ids:['anatomy-of-eternity','inner-temple','fractured-identity','beyond-the-vessel','silent-witness']},
@@ -21,7 +24,7 @@
   function toast(message){clearTimeout(toastTimer);$('toast').textContent=message;$('toast').hidden=false;toastTimer=setTimeout(()=>$('toast').hidden=true,2700)}
   function validProducts(data){return(Array.isArray(data)?data:[]).filter(p=>p&&p.active&&p.id&&p.name&&p.image&&['hoodies','tees'].includes(p.category)&&Number.isFinite(Number(p.price))&&Number(p.price)>0)}
   function setProducts(data){
-    products=validProducts([...new Map([...validProducts(data),...latest].map(p=>[p.id,p])).values()]);byId=new Map(products.map(p=>[p.id,p]));
+    products=validProducts([...new Map([...validProducts(repairArtwork(data)),...latest].map(p=>[p.id,p])).values()]);byId=new Map(products.map(p=>[p.id,p]));
     bag=bag.filter(x=>byId.has(x.id));saveBag();
     setHero(heroId);
     const cover=byId.get('ego-awakening');image($('beyondCover'),cover?.image,cover?.name||'Beyond Perception');
@@ -105,5 +108,5 @@
   for(const id of ['productDialog','bagDialog','orderDialog','zoomDialog']){const d=$(id);d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()})}
   const snapshot=window.DEMO_CATALOG||[];setProducts(snapshot);
   // Read-only catalogue connection; the demo never modifies the production database.
-  if(window.CC?.read)CC.read('products',snapshot).then(data=>{if(validProducts(data).length)setProducts(data)}).catch(()=>{});
+  if(window.CC?.read)CC.read('products',snapshot).then(data=>{if(validProducts(repairArtwork(data)).length)setProducts(data)}).catch(()=>{});
 })();

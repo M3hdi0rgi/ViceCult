@@ -23,3 +23,23 @@ event({size:'L'});assert.equal(get('addBag').disabled,false);get('addBag').liste
 event({bagAction:'plus',id:'sensory-hypnosis',size:'L'});assert.equal(get('subtotal').textContent,'560 MAD');
 get('reviewOrder').listeners.click();assert.match(get('orderText').textContent,/2 × Hypnosis/);assert.equal(get('orderDialog').open,true);
 console.log('PASS 10 latest, 57 total, 37 hoodies, collection filters, hero switch, front/back, sizes, cart, quantity, demo order');
+
+// Every Instagram T-shirt must use verified local media in both snapshot and live feeds.
+const repaired=ctx.window.DEMO_CATALOG.filter(p=>p.category==='tees'&&p.id.startsWith('ig-product-'));
+assert.equal(repaired.length,10);
+for(const p of repaired){
+  assert.match(p.image,/^assets\/tees\/[a-z-]+\.webp$/);
+  const bytes=fs.readFileSync(p.image);assert.equal(bytes.toString('ascii',0,4),'RIFF');assert.equal(bytes.toString('ascii',8,12),'WEBP');
+  event({product:p.id});assert.equal(get('detailImage').src,p.image);
+}
+assert.equal(ctx.window.DEMO_CATALOG.find(p=>p.id==='vice-expansion-10').image,'product-10.webp');
+event({filter:'tees'});assert.match(get('resultCount').textContent,/20 designs/);
+// Simulate a refresh supplying expired links and even a missing Horus image.
+const live=ctx.window.DEMO_CATALOG.map(p=>p.id.startsWith('ig-product-')?{...p,image:p.name==='Horus Oracle'?'':'https://expired.cdninstagram.com/mockup.webp'}:p);
+ctx.CC=ctx.window.CC={read:()=>Promise.resolve(live)};
+vm.runInContext(fs.readFileSync('storefront.js','utf8'),ctx);
+setImmediate(()=>{
+  event({filter:'tees'});assert.match(get('resultCount').textContent,/20 designs/);
+  for(const p of repaired){event({product:p.id});assert.equal(get('detailImage').src,p.image);}
+  console.log('PASS 10 exact local T-shirt assets, 20 T-shirts retained, live refresh overrides obsolete and empty artwork URLs');
+});
