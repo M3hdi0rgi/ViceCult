@@ -6,3 +6,10 @@ Based on liquid-metal-demo, with catalogue and ordering logic preserved.
 - Reduced-motion and offscreen/hidden-page handling; mobile adaptive resolution.
 - npm ci; npm run build; npm test. Build copies existing static assets and routes into dist, then bundles React.
 - No production deployment or database/API modifications. Preview is noindex.
+
+## V4.1
+- Higher-resolution adaptive chrome rendering, smoother organic contours and wider specular reflections.
+- Existing split mockups display the back first in the hero, featured exhibition, catalogue and product details. Front/both remain available; image files are unchanged.
+- React Bits Magnet on the primary CTA and GlareHover on CTA/featured frames (reflections never overlap the product photograph).
+- Mobile featured rail scrolls horizontally, while the page itself fits the viewport.
+- Desktop and mobile browser checks cover view selection, product switching, size selection, cart and order summary.

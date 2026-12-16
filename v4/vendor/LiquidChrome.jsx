@@ -6,7 +6,7 @@
 import { useEffect, useRef, useState } from 'react';
 import './LiquidChrome.css';
 
-const PIXEL_BUDGET = 2.4e6;
+const PIXEL_BUDGET = 4.8e6;
 const SIM_CELL = 4;
 const SIM_STEP = 1 / 120;
 
@@ -121,7 +121,7 @@ vec3 studio(vec3 r, float blur) {
   vec2 p = r.xy / max(r.z + 1.0, 0.05);
   p += uShift * smoothstep(0.3, 1.0, length(p));
   float radius = length(p);
-  float soft = 0.008 + blur;
+  float soft = 0.024 + blur;
   vec2 dir = p / max(radius, 1e-3);
   float key = lamp(p, vec2(-0.25, 0.42), vec2(0.3, 0.12), soft);
   float side = lamp(p, vec2(0.48, 0.12), vec2(0.06, 0.3), soft);
@@ -137,9 +137,9 @@ vec3 studio(vec3 r, float blur) {
     tone += 2.4 * exp(-pow((radius - 1.4) / width, 2.0)) * min(1.0, 0.06 / width) * (0.6 + 0.4 * rise);
     return vec3(tone) * (1.0 - 0.5 * side) * (1.0 - 0.3 * ground) + 0.8 * key;
   }
-  float width = 0.015 + soft * 2.0;
+  float width = 0.035 + soft * 2.0;
   float rim = exp(-abs(radius - 1.0) / width) * 0.031 / width * (0.8 + smoothstep(-0.5, 0.8, p.y));
-  float band = 1.0 - 0.95 * smoothstep(1.04 - soft, 1.12 + soft, radius);
+  float band = 1.0 - 0.95 * smoothstep(0.97 - soft, 1.19 + soft, radius);
   float wall = smoothstep(1.25, 1.55, radius) * (0.6 + 0.4 * rise);
   float streak = smoothstep(0.2, 0.8, 0.5 + 0.5 * sin(atan(dir.y, dir.x) * 3.0 + 0.6));
   vec3 color = vec3(0.004, 0.004, 0.005) + 0.02 * smoothstep(-0.4, 0.6, p.y);
@@ -185,8 +185,8 @@ float liquidSilhouette(vec2 p, float aspect, float time) {
   float bot=-.014+sin(xt*17.0-time*.67)*.022+sin(xt*42.0+time*.8)*.012;
   float d=abs(y-top)-(.041+.019*sin(xt*18.0+time*.35));
   d=smoothMin(d,abs(y-bot)-(.041+.025*cos(xt*13.0+time*.55)),.025);
-  float left=.012+sin(y*15.0-time*.53)*.047+cos(y*29.0+time*.4)*.021;
-  float right=aspect-.014+cos(y*14.0+time*.59)*.048;
+  float left=.012+sin(y*12.0-time*.53)*.034+cos(y*22.0+time*.4)*.014;
+  float right=aspect-.014+cos(y*12.0+time*.59)*.039;
   d=smoothMin(d,abs(x-left)-(.047+.025*sin(y*17.0+time*.5)),.032);
   d=smoothMin(d,abs(x-right)-(.05+.03*cos(y*20.0-time*.4)),.032);
   // Tapered side thorns, fed by the moving edges.
@@ -263,30 +263,37 @@ void main() {
     light *= 0.25;
   }
   vec3 color = pow(aces(light * uExposure), vec3(1.0 / 2.2));
-  float grain = fract(52.9829189 * fract(dot(frag, vec2(0.06711056, 0.00583715))));
-  color += (grain - 0.5) / 255.0;
+  // Keep the filmic reflections clean: no screen-space noise or pixel dithering.
   // The original React Bits flowing chrome is visible in the dark interior.
-  vec3 waveColor = color * 0.41;
+  vec3 waveColor = color * 0.30;
   float ap=uResolution.x/uResolution.y;
   vec2 shapeP=frag/uResolution.y;
-  float d=liquidSilhouette(shapeP,ap,uTime*1.3);
-  float aa=max(fwidth(d)*2.1,0.0015);
+  float t=uTime*1.3;
+  float d=liquidSilhouette(shapeP,ap,t);
+  float aa=max(1.7/uResolution.y,0.0006);
   float cover=1.0-smoothstep(-aa,aa,d);
   float rounded=clamp(-d/.075,0.,1.);
-  vec2 edgeNormal=vec2(dFdx(d),dFdy(d))*uResolution.y;
-  float edgeBevel=0.7*(1.0-rounded)/sqrt(0.12+rounded);
+  // Smooth sample the bevel normal around the fragment, rather than using
+  // GPU 2x2 quad derivatives, which made the chrome appear blocky.
+  float eps=max(2.8/uResolution.y,0.0026);
+  vec2 edgeNormal=vec2(0.0);
+  if(d<aa*2.0) {
+    edgeNormal=vec2(liquidSilhouette(shapeP+vec2(eps,0.),ap,t)-liquidSilhouette(shapeP-vec2(eps,0.),ap,t),
+      liquidSilhouette(shapeP+vec2(0.,eps),ap,t)-liquidSilhouette(shapeP-vec2(0.,eps),ap,t))/(2.0*eps);
+  }
+  float edgeBevel=0.74*(1.0-rounded)/sqrt(0.23+rounded);
   vec2 surfaceSlope=-edgeNormal*edgeBevel;
-  surfaceSlope += slope*.19;
+  surfaceSlope += slope*.14;
   float type=0.5+0.5*sin(shapeP.x*7.5+shapeP.y*8.0+uTime*.65+sin(shapeP.y*17.0));
   vec3 acidTint=mix(vec3(0.70,1.0,0.015),vec3(0.49,0.08,1.),smoothstep(.64,.87,type));
   vec3 f0m=mix(vec3(.93,.97,1.),acidTint,smoothstep(.37,.66,type)*.92);
   // Surface normal from the implicit geometry and directional studio environment.
-  vec3 lm=shade(surfaceSlope,v,.075,f0m);
-  float rim=exp(-abs(d)*120.0);
+  vec3 lm=shade(surfaceSlope,v,.145,f0m);
+  float rim=exp(-abs(d)*82.0);
   lm+=acidTint * rim * (0.22+0.26*type);
   lm += acidTint * .12 * smoothstep(.4,.8,type);
   vec3 melted=pow(aces(lm*1.33),vec3(1.0/2.2));
-  float backgroundAlpha=alpha*.34;
+  float backgroundAlpha=alpha*.24;
   float finalAlpha=cover+backgroundAlpha*(1.0-cover);
   vec3 premultiplied=mix(waveColor*backgroundAlpha,melted,cover);
   fragColor=vec4(premultiplied,finalAlpha);
@@ -467,7 +474,7 @@ const LiquidChrome = ({
       const cssWidth = Math.max(1, rect.width);
       const cssHeight = Math.max(1, rect.height);
       const ratio = Math.min(
-        window.devicePixelRatio || 1,
+        Math.max(1.45, window.devicePixelRatio || 1),
         s.maxRatio,
         Math.sqrt(PIXEL_BUDGET / (cssWidth * cssHeight))
       );

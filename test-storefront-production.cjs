@@ -12,12 +12,15 @@ for(const file of ['demo-catalog.js','latest-drop.js','storefront.js'])vm.runInC
 function event(data){let b=new El();b.dataset=data;click({target:b})}
 assert.equal(get('productGrid').children.length,10);assert.match(get('resultCount').textContent,/10 designs/);
 assert.equal(ctx.window.DEMO_LATEST_DROP.length,10);
-event({hero:'sensory-venom'});assert.equal(get('heroProductName').textContent,'VENOM');
+assert.equal(get('heroFrame').dataset.view,'back');
+event({heroView:'front'});assert.equal(get('heroFrame').dataset.view,'front');
+event({heroView:'both'});assert.equal(get('heroFrame').dataset.view,'both');
+event({hero:'sensory-venom'});assert.equal(get('heroProductName').textContent,'VENOM');assert.equal(get('heroFrame').dataset.view,'back');
 event({filter:'hoodies'});assert.match(get('resultCount').textContent,/37 designs/);
 event({filter:'all'});assert.match(get('resultCount').textContent,/57 designs/);
 event({collection:'architecture'});assert.equal(get('productGrid').children.length,5);
 event({collection:'sensory'});assert.equal(get('productGrid').children.length,10);
-event({product:'sensory-hypnosis'});assert.equal(get('productTitle').textContent,'Hypnosis');assert.equal(get('viewControls').hidden,false);assert.equal(get('productDialog').open,true);
+event({product:'sensory-hypnosis'});assert.equal(get('productTitle').textContent,'Hypnosis');assert.equal(get('viewControls').hidden,false);assert.equal(get('productDialog').open,true);assert.equal(get('detailFrame').dataset.view,'back');
 event({view:'back'});assert.equal(get('detailFrame').dataset.view,'back');
 event({view:'front'});assert.equal(get('detailFrame').dataset.view,'front');
 event({size:'L'});assert.equal(get('addBag').disabled,false);get('addBag').listeners.click();assert.equal(get('bagCount').textContent,1);assert.equal(get('subtotal').textContent,'280 MAD');
@@ -45,3 +48,4 @@ setImmediate(()=>{
   event({filter:'new'});assert.match(get('resultCount').textContent,/9 designs/);console.log('PASS inactive latest design respected');
   console.log('PASS 10 exact local T-shirt assets, 20 T-shirts retained, live refresh overrides obsolete and empty artwork URLs');
 });
+
