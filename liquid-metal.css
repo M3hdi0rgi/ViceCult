@@ -186,3 +186,116 @@ dialog::backdrop{background:#050507b8;backdrop-filter:blur(6px);}
 @media(max-width:340px){.hero h1{font-size:49px}.site-header{padding-inline:7px}.brand{flex-basis:97px}.brand img{width:97px}.header-actions{gap:5px}.hero-sample{padding:8px}}
 /* No autonomous animation. Motion limited to the user's direct input; no GPU canvas. */
 *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+
+/* CHAOS CULT — ACID CHROME / Y2K RELIQUARY
+   The actual 3D sculptures are rendered offline with physically based mirror
+   materials, studio softboxes and acid/violet reflections. Styling is confined
+   to the UI; the original photography is never filtered, warped or recoloured. */
+:root{
+ --paper:#080a09;--ink:#f5f6f0;--dark:#090a09;--line:#343b30;
+ --acid:#c6ff36;--acid-dark:#80bc08;--violet:#a875ff;--violet2:#d7beff;
+ --muted:#acb2a9;--glass-edge:#c6ff36;
+ --chrome-bevel:linear-gradient(132deg,#f3f7f9 0%,#818e91 5%,#1b2327 14%,#e3edf1 21%,#777d87 29%,#272a32 40%,#a293b5 52%,#eeeef3 57%,#556168 65%,#202624 76%,#d1efa3 88%,#505a40 92%,#e6f6c9 100%);
+ --chrome-type:linear-gradient(180deg,#f8fffa 0%,#e8f2eb 18%,#777d7b 36%,#252b2c 48%,#f5fbf6 51%,#b8c9bd 64%,#636f66 78%,#d5f4c1 95%);
+}
+body{background:#080a09;color:var(--ink)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,.search-field:focus-within{outline-color:var(--acid)}
+[data-material="sensory"]{--glass-edge:#c6ff36;--glass-color:rgba(163,240,51,.12)}
+[data-material="artifacts"],[data-material="beyond"]{--glass-edge:#e4b85e;--glass-color:rgba(137,71,255,.19)}
+[data-material="architecture"]{--glass-edge:#dfe9ef;--glass-color:rgba(146,174,210,.12)}
+[data-material="ritual"]{--glass-edge:#f05a60;--glass-color:rgba(192,40,57,.15)}
+.preview-strip{border-bottom-color:#354020;color:#bdbdb5;background:#080a08}
+.preview-strip a{color:var(--acid)}
+.site-header{background:linear-gradient(130deg,#242a20 0%,#101313e8 30%,#191321e8 74%,#283124 100%);border:1px solid #9aa79570;border-radius:16px 12px 18px 12px;
+ box-shadow:0 13px 40px #000c,inset 0 2px 1px #e2f1d75e,inset 0 -2px 0 #accb653f,inset 0 0 18px #9eab9820}
+.glass-nav:before{border-width:2px;background:var(--chrome-bevel)}
+.main-nav button:hover,.icon-button:hover{color:var(--acid)}
+.main-nav button[data-shop="new"]{color:var(--acid)}
+.bag-button{background:linear-gradient(154deg,#575e54,#151914 43%,#282d24 90%);border:1px solid #899d6e;border-radius:9px;box-shadow:inset 0 1px 0 #eef8d47a,0 3px 10px #0009}
+.bag-button span{background:var(--acid);color:#080c02}
+.hero{padding-top:30px;padding-bottom:clamp(66px,7vw,100px);gap:clamp(24px,4vw,60px);align-items:center;min-height:0}
+.hero:before{background:radial-gradient(ellipse at 17% 26%,#a8e92818 0%,transparent 44%),radial-gradient(ellipse at 92% 45%,#8548c425,transparent 50%),radial-gradient(ellipse at 49% 88%,#a1bb2720,transparent 33%)}
+.hero-copy{position:relative}
+.chrome-logo-stage{width:min(100%,430px);height:auto;aspect-ratio:1080/550;margin:-2px 0 4px;display:grid;place-items:center}
+.glass-sculpture{width:100%;height:100%;object-fit:contain;z-index:0;filter:drop-shadow(0 10px 12px #000b);display:block}
+.chrome-logo{position:relative;z-index:1;width:62%;max-height:45%;height:auto;object-fit:contain;align-self:center}
+.hero-kicker{color:var(--acid);letter-spacing:.18em;margin-bottom:12px}
+.hero-kicker span{background:var(--acid)}
+.hero h1{color:#f0f4eb;font-size:clamp(58px,7.5vw,112px);line-height:.85;letter-spacing:-.078em}
+.hero h1 em{display:inline-block;color:#c4d8c3;background:var(--chrome-type);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+ -webkit-text-stroke:.65px #b2c4b1;filter:drop-shadow(0 4px 0 #131c13) drop-shadow(0 9px 12px #000b);padding-right:.055em}
+.hero p{color:#c6cbc0;margin:25px 0 23px}
+.primary,.dark{color:#080c02;background:linear-gradient(157deg,#eeffb2 0%,#c6ff36 20%,#a8e100 48%,#719d07 49%,#c2ed58 77%,#9fcf2e 100%);border:1px solid #d6ff8b;border-radius:8px;box-shadow:inset 0 2px 1px #faffd4be,inset 0 -3px 3px #4263027a,0 6px 17px #000a;font-weight:900}
+.primary:hover,.dark:hover{background:linear-gradient(155deg,#f5ffd0,#d7ff5a 45%,#addb22 55%,#ebffa7);color:#0a1400}
+.primary:disabled,.dark:disabled{opacity:.45;cursor:not-allowed}
+.text-link,.text-link.light{color:#e0e6d8}
+.text-link:hover,.text-link.light:hover{color:var(--acid)}
+.hero-sample{border-color:#444e39;background:linear-gradient(150deg,#20271b,#10130f);border-radius:6px;color:#c7cfc2}
+.hero-sample.active,.hero-sample:hover{color:var(--acid);border-color:#b8e567;background:#222d12;box-shadow:inset 0 0 0 1px #6b8932}
+.hero-sample span{box-shadow:inset 0 1px 1px #fff7}
+.hero-visual{position:relative;flex-direction:column;align-items:stretch;justify-content:flex-start;padding:9px 9px 0;border-radius:17px 12px 19px 12px;
+ background:linear-gradient(145deg,#353d2c,#121710 38%,#24202b 80%,#3a4428);border:2px solid #818f76;box-shadow:0 25px 65px #000b,inset 0 2px 2px #f1ffe077,inset 0 0 0 2px #11190d,0 0 0 1px #252b1c}
+.hero-visual:before{border-width:3px;background:var(--chrome-bevel);border-radius:inherit}
+.hero-image{background:#151915;border-radius:0;box-shadow:0 0 0 1px #080c08,0 0 0 2px #a6ba8855;overflow:hidden}
+.hero-product{color:#f0f3ea;font-weight:800;background:none;box-shadow:none}
+.hero-price b{color:var(--acid)}
+.acid-drip-art{position:absolute;left:1%;width:98%;height:auto;aspect-ratio:1200/250;bottom:0;transform:translateY(80%);pointer-events:none;z-index:4;filter:drop-shadow(0 10px 10px #0009)}
+.service-bar{border-color:#38452a;background:linear-gradient(90deg,#141a0d,#080a08 43%,#1a1325);color:#cfd6c6;letter-spacing:.05em}
+.service-bar i{color:var(--acid)}
+.section-heading h2{color:#f5f6ed}
+.section-heading .eyebrow{color:var(--acid)}
+.shop-tools{border-color:#384333}
+.filters button,.search-field,.outline{background:linear-gradient(160deg,#292e25,#101410 52%,#191e17);border-color:#4b5841;color:#e5e9e1;border-radius:5px}
+.filters button:hover,.outline:hover{border-color:var(--acid);color:var(--acid)}
+.filters button.selected{background:var(--acid);border-color:#e3ffac;color:#101807}
+.search-field input,.sort-field select{color:#e4e9df}
+.sort-field,.results-line{color:#b3bbad}
+.product-card{border-bottom:1px solid var(--product-accent,#435139);padding-bottom:17px}
+.product-media,.collection-tile,.collection-tile.sensory,.detail-frame{
+ background:linear-gradient(145deg,var(--glass-color),transparent 40%),linear-gradient(135deg,#343a33,#141715 45%,#30293a);
+ border:1px solid #737e71;border-radius:10px 6px 12px 6px;padding:6px;
+ box-shadow:inset 0 1px 0 #efffed69,inset 0 0 0 1px #151913,0 7px 18px #0007
+}
+.glass-frame:before{border-width:2px;background:var(--chrome-bevel)}
+.product-card[data-material] .product-media:before,.collection-tile[data-material]:before{background:linear-gradient(133deg,#e4eae8 0%,#879383 9%,#202827 22%,#eaf3ed 33%,#343930 43%,#afb7bc 57%,#252924 72%,var(--glass-edge) 88%,#4c564a 94%,#d9e4d8 100%)}
+.product-media img,.product-media.split-mockup img,.collection-tile img,.hero-image img{filter:none;opacity:1;mix-blend-mode:normal}
+.product-media:hover,.collection-tile:hover{border-color:var(--glass-edge);box-shadow:inset 0 2px 0 #fff6,0 7px 18px #0009}
+.quick-add{background:#151b12ec;color:var(--acid);border-color:#7c8d67;border-radius:6px}
+.product-media:hover .quick-add{background:var(--acid);color:#0c1403}
+.new-label{background:var(--acid);color:#111908}
+.product-name{color:#f1f3ed}.product-price{color:#d6ecbd}.product-sub{color:#aab4a4}
+.collection-tile strong{color:#f0f3ee}
+.collection-tile small,.collection-tile b{color:var(--glass-edge)}
+.bottom-banner{background:radial-gradient(ellipse at 15% 50%,#648b231c,transparent 45%),linear-gradient(105deg,#141b10,#0b0d0b 65%,#25162f);border-color:#435132}
+footer{background:#090b09;border-color:#323c2b}
+dialog,.glass-dialog,.bag-dialog{background:linear-gradient(145deg,#22271f,#10140f 42%,#17141d);border-color:#7f8d74}
+dialog::backdrop{background:#060906c9}
+.glass-dialog:before{border-color:#acbd9766;box-shadow:inset 0 1px 1px #ebffdb54}
+.detail-media{background:#0c100b}
+.detail-info .eyebrow,.detail-price{color:var(--glass-edge)}
+.detail-description,.size-header small,.bag-item p,.bag-empty,.bag-bottom small,.order-dialog p{color:#b9c3b2}
+.close,.close-inline,.sizes button,.view-controls,.image-expand,.quantity button{background:#272e23;color:#ecf1e7;border-color:#67765a}
+.sizes button.selected{background:var(--acid);color:#101806;border-color:#e8ffa8}
+.purchase-bar,.bag-bottom{background:#151a13}
+.bag-heading,.bag-bottom,.bag-item{border-color:#3f4a37}
+#toast{background:var(--acid);color:#101906}
+@media(min-width:761px) and (max-width:1050px){
+ .hero-copy{padding-left:0;padding-right:0}.hero h1{font-size:clamp(48px,6.9vw,77px)}
+ .chrome-logo-stage{width:min(100%,360px)}
+}
+@media(max-width:760px){
+ .site-header{border-radius:12px 9px 12px 9px}
+ .site-header>.main-nav{background:#161c13f5;border-color:#8a9b72}
+ .hero{padding:15px 16px 62px;gap:25px}
+ .chrome-logo-stage{width:min(100%,330px);margin:-3px 0 4px}
+ .hero h1{font-size:clamp(56px,14vw,88px)}
+ .hero p{margin:16px 0 18px}
+ .hero-visual{padding:6px 6px 0;border-radius:12px}
+ .hero-product{min-height:48px;padding:10px}
+ .acid-drip-art{transform:translateY(79%)}
+ .product-media,.collection-tile,.collection-tile.sensory,.detail-frame{padding:4px;border-radius:7px 5px 8px 5px}
+ .product-card{padding-bottom:13px}
+}
+@media(max-width:340px){.hero h1{font-size:49px}}
+/* No looping decorative motion. The perceived depth comes from real render
+   geometry, reflections, surface tension, metal highlights and cast shadows. */
