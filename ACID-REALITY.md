@@ -19,3 +19,10 @@ Based on liquid-metal-demo, with catalogue and ordering logic preserved.
 - No initial React, GSAP or WebGL runtime. Featured cards render natively with the existing catalogue; hover and magnet effects are adaptive CSS/transform interactions. React Bits CircularCarousel is opt-in via Explore in 3D, with autoplay disabled.
 - Media starts after initial load/idle and pauses during scrolling, when dialogs open, when offscreen or in a hidden tab. Slow connections, data saver and reduced motion keep the static poster.
 - All original product files and purchase flow remain unchanged.
+
+## V4.3 — sculpted chrome refit
+- New original decorative chrome artwork, generated from the approved visual concept (no brand mark, products, or text in the decorative asset). Optimized transparent WebP used for the page and product frame.
+- Reference-inspired condensed typography, chrome-glass navigation, enlarged logo, liquid acid CTA, elaborate sculptural hero frame and refined metallic campaign card edges.
+- Desktop hero and featured exhibition show the unchanged original front/back mockups together, as in the concept. Mobile hero and product detail open on the back view; all existing view controls remain.
+- Preserved V4.2 performance architecture: no runtime WebGL, native catalogue and on-demand 3D explorer. Decorative artwork is static over the existing lazy video. No product image filtering or modification.
+- Oswald font licensed under SIL OFL (see v4-media/OFL-Oswald.txt).
