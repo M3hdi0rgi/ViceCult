@@ -1,5 +1,9 @@
-# Chaos Cult storefront demo
+# Chaos Cult storefront demo — Sensory Relics
 
-This branch replaces the game-style customer homepage with an original editorial ecommerce storefront. The production main branch, product assets and Supabase schema remain unchanged. The preview reads active product data using the existing public client and includes a catalogue snapshot as a fallback. Its shopping bag is stored separately in the browser; order review is a simulation and submits neither orders nor payments. Open the original store link for actual shopping.
+The storefront-demo branch is a separate demonstration, not the live ViceCult checkout or inventory. It includes the 47-product catalogue snapshot plus ten local latest-drop hoodies. The demo merges those ten into successful read-only live catalogue refreshes. No production database writes or order submissions.
 
-Features: responsive catalog, curated new drop, searchable category and collection filters, sorting, product preview, sizes, quantities, cart persistence, demo order review. No fitting room or admin tools on the public homepage. The existing admin files are inherited unchanged.
+Visual direction: black and graphite editorial storefront, official original chrome logo, acid-green CTAs, true-colour mockups, front/back views from the original split images, responsive collections and shopping bag.
+
+New collection name Sensory Relics and unnamed file titles Sonic, Neural, Vortex, Hypnosis — Crimson are proposed working names. Venom, Obsession, Overload, Hypnosis, Ascension and Euphoria come from the supplied filenames. Demo price 280 MAD each, consistent with the recent hoodie drop pricing; no verified stock count or real checkout. Full original WebP files stored byte-for-byte under assets/drops/sensory-relics/.
+
+Test: node test-demo-v2.cjs (mock-DOM functional checks). Browser viewport testing remains necessary due to protected Vercel preview and unavailable local Chromium binary.

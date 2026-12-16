@@ -1,0 +1,122 @@
+window.DEMO_LATEST_DROP = [
+  {
+    "id": "sensory-sonic",
+    "name": "Sonic",
+    "image": "assets/drops/sensory-relics/sonic.webp",
+    "description": "Sound takes form. Molten orange currents flow around a sculptural chrome ear, with a matching horizontal chest sigil. Black hoodie with front and back graphics.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 200,
+    "accent": "#ff771e",
+    "splitMockup": true
+  },
+  {
+    "id": "sensory-hypnosis-crimson",
+    "name": "Hypnosis — Crimson",
+    "image": "assets/drops/sensory-relics/hypnosis-crimson.webp",
+    "description": "A crimson gaze framed in liquid bone and black-metal curves. The eye motif returns on the chest. Black hoodie with front and back graphics.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 201,
+    "accent": "#df2735",
+    "splitMockup": true
+  },
+  {
+    "id": "sensory-venom",
+    "name": "Venom",
+    "image": "assets/drops/sensory-relics/venom.webp",
+    "description": "A cobalt cobra rises through a sharp silver frame. A compact matching serpent emblem sits at the chest. Black hoodie with front and back graphics.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 202,
+    "accent": "#365cff",
+    "splitMockup": true
+  },
+  {
+    "id": "sensory-neural",
+    "name": "Neural",
+    "image": "assets/drops/sensory-relics/neural.webp",
+    "description": "A chrome brain wrapped in cyan currents. A fluid, blade-like chest sigil mirrors the back artwork. Black hoodie with front and back graphics.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 203,
+    "accent": "#19d9ee",
+    "splitMockup": true
+  },
+  {
+    "id": "sensory-vortex",
+    "name": "Vortex",
+    "image": "assets/drops/sensory-relics/vortex.webp",
+    "description": "A spiralling chrome void with acid-yellow accents. The front carries a matching symmetrical sigil. Black hoodie with front and back graphics.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 204,
+    "accent": "#e8d61b",
+    "splitMockup": true
+  },
+  {
+    "id": "sensory-obsession",
+    "name": "Obsession",
+    "image": "assets/drops/sensory-relics/obsession.webp",
+    "description": "An ivory skull encased in black and molten amber. A matching skull emblem marks the chest. Black hoodie with front and back graphics.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 205,
+    "accent": "#e76a24",
+    "splitMockup": true
+  },
+  {
+    "id": "sensory-overload",
+    "name": "Overload",
+    "image": "assets/drops/sensory-relics/overload.webp",
+    "description": "An anatomical red heart framed by ivory blades. The front echoes the heart in a compact emblem. Black hoodie with front and back graphics.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 206,
+    "accent": "#dd252f",
+    "splitMockup": true
+  },
+  {
+    "id": "sensory-hypnosis",
+    "name": "Hypnosis",
+    "image": "assets/drops/sensory-relics/hypnosis.webp",
+    "description": "An acid-green eye emerges from bone and black liquid forms. A smaller matching eye sits on the chest. Black hoodie with front and back graphics.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 207,
+    "accent": "#c2e747",
+    "splitMockup": true
+  },
+  {
+    "id": "sensory-ascension",
+    "name": "Ascension",
+    "image": "assets/drops/sensory-relics/ascension.webp",
+    "description": "A turquoise scarab encased in ivory metallic armour. The matching chest emblem carries the same sculptural detail. Black hoodie with front and back graphics.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 208,
+    "accent": "#16a9a5",
+    "splitMockup": true
+  },
+  {
+    "id": "sensory-euphoria",
+    "name": "Euphoria",
+    "image": "assets/drops/sensory-relics/euphoria.webp",
+    "description": "A violet moth spreads its ivory-edged wings. The chest features a compact version of the same design. Black hoodie with front and back graphics.",
+    "category": "hoodies",
+    "price": 280,
+    "active": true,
+    "position": 209,
+    "accent": "#a66cf4",
+    "splitMockup": true
+  }
+];

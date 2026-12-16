@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0b0b0f">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#09090a">
 <title>CHAOS CULT — Streetwear Storefront Demo</title>
 <meta name="description" content="Explore Chaos Cult’s original graphic hoodies and tees. A modern streetwear storefront concept.">
-<link rel="icon" href="assets/v2-original-1.webp"><link rel="stylesheet" href="storefront.css">
-<script src="config.js" defer></script><script src="store-data.js" defer></script><script src="demo-catalog.js" defer></script><script src="storefront.js" defer></script>
+<link rel="icon" href="assets/v2-original-1.webp"><link rel="stylesheet" href="storefront.css?v=2">
+<script src="config.js" defer></script><script src="store-data.js" defer></script><script src="demo-catalog.js" defer></script><script src="latest-drop.js" defer></script><script src="storefront.js?v=2" defer></script>
 </head>
 <body>
 <div class="preview-strip"><span>STOREFRONT DEMO</span><a href="https://vicecult.vercel.app/" target="_blank" rel="noopener">Original store ↗</a></div>
@@ -17,21 +17,27 @@
 </header>
 <main>
   <section class="hero" aria-labelledby="heroTitle">
-    <div class="hero-copy"><div class="hero-kicker"><span></span> ARCHITECTURE OF THE SOUL</div>
-      <h1 id="heroTitle">WEAR THE<br><em>UNSEEN.</em></h1>
-      <p>Darkwear, sacred geometry and underground culture. Designed in Casablanca.</p>
-      <div class="hero-actions"><button class="primary" data-shop="new">Explore new drop <span>↗</span></button><button class="text-link light" data-shop="all">Shop all clothing <span>→</span></button></div>
+    <div class="hero-copy"><div class="hero-kicker"><span></span> CHAOS CULT / LATEST DROP</div>
+      <h1 id="heroTitle">SENSORY<br><em>RELICS.</em></h1>
+      <p>Liquid chrome. Altered senses. Ten graphic hoodies shaped by underground culture.</p>
+      <div class="hero-actions"><button class="primary" data-shop="new">Explore the drop <span>↗</span></button><button class="text-link light" data-shop="all">Shop all clothing <span>→</span></button></div>
+      <div class="hero-samples" aria-label="Featured designs">
+        <button class="hero-sample active" data-hero="sensory-hypnosis"><span style="--swatch:#c2e747"></span>Hypnosis</button>
+        <button class="hero-sample" data-hero="sensory-venom"><span style="--swatch:#365cff"></span>Venom</button>
+        <button class="hero-sample" data-hero="sensory-euphoria"><span style="--swatch:#a66cf4"></span>Euphoria</button>
+      </div>
     </div>
-    <div class="hero-visual"><div class="hero-image"><img src="assets/drops/anatomy-of-eternity.webp" alt="Anatomy of Eternity black hoodie — original front and back mockup" fetchpriority="high"></div><button class="hero-product" data-product="anatomy-of-eternity"><span>ANATOMY OF ETERNITY</span><span class="hero-price">280 MAD <b>↗</b></span></button></div>
+    <div class="hero-visual"><div class="hero-image"><img id="heroImage" src="assets/drops/sensory-relics/hypnosis.webp" alt="Hypnosis — original front and back mockup" fetchpriority="high"></div><button class="hero-product" data-product="sensory-hypnosis"><span id="heroProductName">HYPNOSIS</span><span class="hero-price">280 MAD <b>↗</b></span></button></div>
   </section>
   <div class="service-bar"><span><i>✦</i> Designed in Casablanca</span><span><i>✦</i> Original Chaos Cult artwork</span><span><i>✦</i> Free delivery in Casablanca</span></div>
   <section class="shop-section" id="shop" aria-labelledby="shopHeading">
-    <div class="section-heading"><div><p class="eyebrow">SHOP CHAOS CULT</p><h2 id="shopHeading">The latest drop.</h2></div><button class="text-link" data-shop="all">View all clothing <span>↗</span></button></div>
+    <div class="section-heading"><div><p class="eyebrow">LATEST COLLECTION</p><h2 id="shopHeading">Sensory Relics.</h2></div><button class="text-link" data-shop="all">View all clothing <span>↗</span></button></div>
     <div class="shop-tools"><div class="filters" role="group" aria-label="Filter products"><button data-filter="new" class="selected">New drop</button><button data-filter="all">All</button><button data-filter="hoodies">Hoodies</button><button data-filter="tees">T-shirts</button></div><div class="shop-controls"><label class="search-field"><span class="search-icon"></span><input id="search" type="search" placeholder="Search designs" autocomplete="off" aria-label="Search designs"></label><label class="sort-field"><span>Sort:</span><select id="sort" aria-label="Sort products"><option value="new">Newest</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name A–Z</option></select></label></div></div>
     <div class="results-line"><span id="resultCount" aria-live="polite">Loading catalogue…</span><button id="clear" hidden>Clear search ×</button></div>
     <div class="product-grid" id="productGrid" aria-live="polite"></div><div class="more-wrap"><button class="outline" id="loadMore" hidden>Show more designs <span>↓</span></button></div>
   </section>
   <section class="collection-section" id="collections" aria-labelledby="collectionHeading"><div class="section-heading"><div><p class="eyebrow">ENTER THE CULT</p><h2 id="collectionHeading">Explore the collections.</h2></div></div><div class="collection-grid">
+    <button class="collection-tile sensory" data-collection="sensory"><img src="assets/drops/sensory-relics/euphoria.webp" alt="Euphoria front and back hoodie mockup" loading="lazy"><span><small>10 DESIGNS</small><strong>Sensory<br>Relics</strong><b>Explore ↗</b></span></button>
     <button class="collection-tile" data-collection="architecture"><img src="assets/drops/inner-temple.webp" alt="The Inner Temple front and back hoodie mockup" loading="lazy"><span><small>5 DESIGNS</small><strong>Architecture<br>of the Soul</strong><b>Explore ↗</b></span></button>
     <button class="collection-tile artifacts" data-collection="artifacts"><img src="assets/drops/prism-of-existence.webp" alt="Prism of Existence front and back hoodie mockup" loading="lazy"><span><small>5 DESIGNS</small><strong>Artifacts of<br>Consciousness</strong><b>Explore ↗</b></span></button>
     <button class="collection-tile beyond" data-collection="beyond"><img id="beyondCover" alt="Beyond Perception collection" loading="lazy"><span><small>3 DESIGNS</small><strong>Beyond<br>Perception</strong><b>Explore ↗</b></span></button>
@@ -39,7 +45,7 @@
   <section class="bottom-banner"><img src="assets/v2-original-1.webp" alt="Chaos Cult"><div><h2>WEAR THE FORBIDDEN.</h2><p>Metal. Streetwear. Underground culture.</p></div><button class="primary" data-shop="all">Discover the catalogue ↗</button></section>
 </main>
 <footer><span>© Chaos Cult · Casablanca, Morocco</span><a href="https://vicecult.vercel.app/" target="_blank" rel="noopener">Original ViceCult store ↗</a><span>Demo — no orders are submitted.</span></footer>
-<dialog id="productDialog" class="product-dialog" aria-labelledby="productTitle"><button class="close" id="productClose" type="button" aria-label="Close product">×</button><div class="detail-layout"><div class="detail-media"><img id="detailImage" alt=""><button id="zoomOpen" class="image-expand" type="button">Full image ↗</button></div><div class="detail-info"><p id="detailCollection" class="eyebrow"></p><h2 id="productTitle"></h2><p id="detailPrice" class="detail-price"></p><p id="detailDescription" class="detail-description"></p><div class="size-header"><strong>Select size</strong><small id="sizeHint">Choose your size</small></div><div id="sizeOptions" class="sizes" role="group" aria-label="Select size"></div><div class="purchase-bar"><button id="addBag" class="primary dark" disabled>Add to bag <span id="addPrice"></span></button><p>Free delivery in Casablanca</p></div></div></div></dialog>
+<dialog id="productDialog" class="product-dialog" aria-labelledby="productTitle"><button class="close" id="productClose" type="button" aria-label="Close product">×</button><div class="detail-layout"><div class="detail-media"><div id="detailFrame" class="detail-frame"><img id="detailImage" alt=""></div><div id="viewControls" class="view-controls" role="group" aria-label="Mockup view" hidden><button type="button" data-view="both" aria-pressed="true">Both</button><button type="button" data-view="front" aria-pressed="false">Front</button><button type="button" data-view="back" aria-pressed="false">Back</button></div><button id="zoomOpen" class="image-expand" type="button">Full image ↗</button></div><div class="detail-info"><p id="detailCollection" class="eyebrow"></p><h2 id="productTitle"></h2><p id="detailPrice" class="detail-price"></p><p id="detailDescription" class="detail-description"></p><div class="size-header"><strong>Select size</strong><small id="sizeHint">Choose your size</small></div><div id="sizeOptions" class="sizes" role="group" aria-label="Select size"></div><div class="purchase-bar"><button id="addBag" class="primary dark" disabled>Add to bag <span id="addPrice"></span></button><p>Free delivery in Casablanca</p></div></div></div></dialog>
 <dialog id="zoomDialog" class="zoom-dialog" aria-label="Full product mockup"><button id="zoomClose" class="close" aria-label="Close full image">×</button><img id="zoomImage" alt=""></dialog>
 <dialog id="bagDialog" class="bag-dialog" aria-labelledby="bagTitle"><div class="bag-heading"><h2 id="bagTitle">Your bag <span id="bagTitleCount"></span></h2><button class="close-inline" id="bagClose" aria-label="Close bag">×</button></div><div id="bagItems" class="bag-items"></div><div class="bag-bottom"><div class="total"><span>Subtotal</span><strong id="subtotal">0 MAD</strong></div><small>Delivery and final availability confirmed separately.</small><button id="reviewOrder" class="primary dark">Review demo order ↗</button><button id="continueShopping" class="text-link">Continue shopping →</button></div></dialog>
 <dialog id="orderDialog" class="order-dialog" aria-labelledby="orderTitle"><button class="close" id="orderClose" aria-label="Close demo order">×</button><h2 id="orderTitle">Order preview</h2><p>This is a demo. No order will be sent or payment collected.</p><pre id="orderText"></pre><button id="copyOrder" class="primary dark">Copy order summary</button><a class="text-link" href="https://vicecult.vercel.app/" target="_blank" rel="noopener">Visit the original store ↗</a></dialog>

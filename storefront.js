@@ -1,40 +1,44 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
+  const latest=window.DEMO_LATEST_DROP||[];
   const collections = {
+    sensory:{title:'Sensory Relics',ids:latest.map(p=>p.id)},
     architecture:{title:'Architecture of the Soul',ids:['anatomy-of-eternity','inner-temple','fractured-identity','beyond-the-vessel','silent-witness']},
     artifacts:{title:'Artifacts of Consciousness',ids:['prism-of-existence','divine-frequency','astral-voyager','infinite-resonance','organic-consciousness']},
     beyond:{title:'Beyond Perception',ids:['ego-awakening','liquid-consciousness','ego-ascension']}
   };
-  const newIds=Object.values(collections).flatMap(c=>c.ids), newSet=new Set(newIds);
+  const newIds=collections.sensory.ids, newSet=new Set(newIds), featuredIds=Object.values(collections).flatMap(c=>c.ids);
   const categoryLabel=p=>p.category==='tees'?'Graphic T-shirt':'Graphic hoodie';
   const groupOf=id=>Object.values(collections).find(c=>c.ids.includes(id));
   const money=v=>Number(v).toLocaleString('en-MA',{maximumFractionDigits:2})+' MAD';
   const node=(tag,className,text)=>{const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=text;return el};
   const image=(el,src,alt)=>{el.alt=alt||'';el.onerror=()=>{el.onerror=null;el.src='media-unavailable.svg'};el.src=src||'media-unavailable.svg';};
-  let products=[], byId=new Map(), filter='new', query='', sort='new', limit=8, selected=null, size=null, toastTimer;
+  let heroId='sensory-hypnosis';
+  let products=[], byId=new Map(), filter='new', query='', sort='new', limit=10, selected=null, size=null, toastTimer;
   let bag=[];try{const parsed=JSON.parse(localStorage.getItem('chaos-cult-storefront-demo-bag')||'[]');if(Array.isArray(parsed))bag=parsed.filter(x=>x&&typeof x.id==='string'&&typeof x.size==='string'&&Number.isInteger(x.qty)&&x.qty>0&&x.qty<=99)}catch{}
   function saveBag(){try{localStorage.setItem('chaos-cult-storefront-demo-bag',JSON.stringify(bag))}catch{}}
   function toast(message){clearTimeout(toastTimer);$('toast').textContent=message;$('toast').hidden=false;toastTimer=setTimeout(()=>$('toast').hidden=true,2700)}
   function validProducts(data){return(Array.isArray(data)?data:[]).filter(p=>p&&p.active&&p.id&&p.name&&p.image&&['hoodies','tees'].includes(p.category)&&Number.isFinite(Number(p.price))&&Number(p.price)>0)}
   function setProducts(data){
-    products=validProducts(data);byId=new Map(products.map(p=>[p.id,p]));
+    products=validProducts([...new Map([...validProducts(data),...latest].map(p=>[p.id,p])).values()]);byId=new Map(products.map(p=>[p.id,p]));
     bag=bag.filter(x=>byId.has(x.id));saveBag();
-    const hero=byId.get('anatomy-of-eternity');if(hero){document.querySelector('.hero-price').firstChild.textContent=money(hero.price)+' ';}
+    setHero(heroId);
     const cover=byId.get('ego-awakening');image($('beyondCover'),cover?.image,cover?.name||'Beyond Perception');
     renderGrid();renderBag();
   }
+  function setHero(id){const p=byId.get(id);if(!p)return;heroId=id;image($('heroImage'),p.image,p.name+' original front and back mockup');$('heroProductName').textContent=p.name.toUpperCase();document.querySelector('.hero-product').dataset.product=p.id;document.querySelector('.hero-price').firstChild.textContent=money(p.price)+' ';document.querySelectorAll('[data-hero]').forEach(b=>{b.classList.toggle('active',b.dataset.hero===id);b.setAttribute('aria-pressed',String(b.dataset.hero===id));});}
   function sortedRows(){
     let rows=products.filter(p=>filter==='all'||(filter==='new'?newSet.has(p.id):collections[filter]?collections[filter].ids.includes(p.id):p.category===filter));
     if(query)rows=rows.filter(p=>(p.name+' '+(p.description||'')+' '+(groupOf(p.id)?.title||'')).toLowerCase().includes(query));
-    const recent=(a,b)=>{const ia=newIds.indexOf(a.id),ib=newIds.indexOf(b.id);if(ia!==-1||ib!==-1){if(ia===-1)return 1;if(ib===-1)return -1;return ia-ib}return Number(b.position||0)-Number(a.position||0)};
+    const recent=(a,b)=>{const ia=featuredIds.indexOf(a.id),ib=featuredIds.indexOf(b.id);if(ia!==-1||ib!==-1){if(ia===-1)return 1;if(ib===-1)return -1;return ia-ib}return Number(b.position||0)-Number(a.position||0)};
     rows.sort(sort==='price-low'?(a,b)=>Number(a.price)-Number(b.price)||recent(a,b):sort==='price-high'?(a,b)=>Number(b.price)-Number(a.price)||recent(a,b):sort==='name'?(a,b)=>a.name.localeCompare(b.name):recent);
     return rows;
   }
   function makeCard(p){
     const card=node('article','product-card'),media=node('button','product-media'),img=node('img'),plus=node('span','quick-add','+');
-    media.type='button';media.dataset.product=p.id;media.setAttribute('aria-label','View '+p.name);img.loading='lazy';img.decoding='async';image(img,p.image,p.name+' original mockup');media.append(img);
-    if(newSet.has(p.id))media.append(node('span','new-label','NEW DROP'));plus.setAttribute('aria-hidden','true');media.append(plus);
+    media.type='button';media.dataset.product=p.id;media.setAttribute('aria-label','View '+p.name);img.loading='lazy';img.decoding='async';image(img,p.image,p.name+' original mockup');media.append(img);if(p.splitMockup){media.classList.add('split-mockup');media.style.setProperty('--product-accent',p.accent||'#c2e747');}
+    if(newSet.has(p.id))card.style.setProperty('--product-accent',p.accent||'#c2e747');plus.setAttribute('aria-hidden','true');media.append(plus);
     const meta=node('div','product-meta'),title=node('button','product-name',p.name);title.type='button';title.dataset.product=p.id;meta.append(title,node('span','product-price',money(p.price)));
     card.append(media,meta,node('p','product-sub',groupOf(p.id)?.title||categoryLabel(p)));return card;
   }
@@ -45,15 +49,16 @@
     $('resultCount').textContent=rows.length+' '+(rows.length===1?'design':'designs')+(rows.length>limit?' · Showing '+Math.min(limit,rows.length):'');
     $('clear').hidden=!query;$('loadMore').hidden=rows.length<=limit;
     document.querySelectorAll('[data-filter]').forEach(b=>{const active=b.dataset.filter===filter;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active))});
-    $('shopHeading').textContent=collections[filter]?.title||({new:'The latest drop.',all:'All clothing.',hoodies:'Graphic hoodies.',tees:'Graphic T-shirts.'}[filter]||'All clothing.');
+    $('shopHeading').textContent=collections[filter]?.title||({new:'Sensory Relics.',all:'All clothing.',hoodies:'Graphic hoodies.',tees:'Graphic T-shirts.'}[filter]||'All clothing.');
   }
-  function showShop(next,scroll=true){filter=next;query='';$('search').value='';sort='new';$('sort').value='new';limit=8;renderGrid();document.querySelector('.main-nav').classList.remove('open');$('mobileNav').setAttribute('aria-expanded','false');if(scroll)$('shop').scrollIntoView({behavior:'smooth',block:'start'});}
+  function showShop(next,scroll=true){filter=next;query='';$('search').value='';sort='new';$('sort').value='new';limit=10;renderGrid();document.querySelector('.main-nav').classList.remove('open');$('mobileNav').setAttribute('aria-expanded','false');if(scroll)$('shop').scrollIntoView({behavior:'smooth',block:'start'});}
   function openProduct(id){
     const p=byId.get(id);if(!p){toast('This design is not currently available.');return}
-    selected=p;size=null;image($('detailImage'),p.image,p.name+' front and back mockup');$('detailCollection').textContent=groupOf(p.id)?.title||categoryLabel(p);$('productTitle').textContent=p.name;$('detailPrice').textContent=money(p.price);$('detailDescription').textContent=p.description||categoryLabel(p)+' by Chaos Cult.';$('addPrice').textContent=money(p.price);$('sizeHint').textContent='Choose your size';$('addBag').disabled=true;
+    selected=p;size=null;$('viewControls').hidden=!p.splitMockup;setView('both');image($('detailImage'),p.image,p.name+' front and back mockup');$('detailCollection').textContent=groupOf(p.id)?.title||categoryLabel(p);$('productTitle').textContent=p.name;$('detailPrice').textContent=money(p.price);$('detailDescription').textContent=p.description||categoryLabel(p)+' by Chaos Cult.';$('addPrice').textContent=money(p.price);$('sizeHint').textContent='Choose your size';$('addBag').disabled=true;
     $('sizeOptions').replaceChildren();for(const s of (p.category==='tees'?['M','L']:['S','M','L','XL','XXL'])){const b=node('button','',s);b.type='button';b.dataset.size=s;b.setAttribute('aria-pressed','false');$('sizeOptions').append(b)}
     if($('bagDialog').open)$('bagDialog').close();if(!$('productDialog').open)$('productDialog').showModal();$('productClose').focus()
   }
+  function setView(view){$('detailFrame').dataset.view=view;document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));}
   function selectSize(s){size=s;$('sizeHint').textContent='Size '+s+' selected';$('addBag').disabled=false;for(const b of $('sizeOptions').children){b.classList.toggle('selected',b.dataset.size===s);b.setAttribute('aria-pressed',String(b.dataset.size===s))}}
   function addProduct(){
     if(!selected||!size)return;
@@ -79,12 +84,12 @@
   }
   document.addEventListener('click',e=>{
     const b=e.target.closest('button');if(!b)return;
-    if(b.dataset.shop)showShop(b.dataset.shop);else if(b.dataset.filter)showShop(b.dataset.filter,false);else if(b.dataset.collection)showShop(b.dataset.collection);else if(b.dataset.product)openProduct(b.dataset.product);else if(b.dataset.bagAction)changeBag(b.dataset.bagAction,b.dataset.id,b.dataset.size);else if(b.closest('#sizeOptions')&&b.dataset.size)selectSize(b.dataset.size);
+    if(b.dataset.hero)setHero(b.dataset.hero);else if(b.dataset.view)setView(b.dataset.view);else if(b.dataset.shop)showShop(b.dataset.shop);else if(b.dataset.filter)showShop(b.dataset.filter,false);else if(b.dataset.collection)showShop(b.dataset.collection);else if(b.dataset.product)openProduct(b.dataset.product);else if(b.dataset.bagAction)changeBag(b.dataset.bagAction,b.dataset.id,b.dataset.size);else if(b.closest('#sizeOptions')&&b.dataset.size)selectSize(b.dataset.size);
   });
-  $('search').addEventListener('input',()=>{query=$('search').value.trim().toLowerCase();limit=8;if(filter!=='all')filter='all';renderGrid()});
-  $('sort').addEventListener('change',()=>{sort=$('sort').value;limit=8;renderGrid()});
-  $('clear').addEventListener('click',()=>{$('search').value='';query='';limit=8;renderGrid()});
-  $('loadMore').addEventListener('click',()=>{limit+=8;renderGrid()});
+  $('search').addEventListener('input',()=>{query=$('search').value.trim().toLowerCase();limit=10;if(filter!=='all')filter='all';renderGrid()});
+  $('sort').addEventListener('change',()=>{sort=$('sort').value;limit=10;renderGrid()});
+  $('clear').addEventListener('click',()=>{$('search').value='';query='';limit=10;renderGrid()});
+  $('loadMore').addEventListener('click',()=>{limit+=10;renderGrid()});
   $('searchOpen').addEventListener('click',()=>{showShop('all');$('search').focus({preventScroll:true})});
   $('mobileNav').addEventListener('click',()=>{const open=document.querySelector('.main-nav').classList.toggle('open');$('mobileNav').setAttribute('aria-expanded',String(open))});
   $('productClose').addEventListener('click',()=>$('productDialog').close());
