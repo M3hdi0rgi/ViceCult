@@ -1,14 +1,9 @@
-# Chaos Cult — liquid metal demo
-Preview-only branch based on the active storefront commit 25bd30446e376d772f0c1600933415f710651307. Never merge or promote without owner review.
+# Chaos Cult — Obsidian Glass demo
+Preview-only branch. The original public domain and production branch are untouched.
 
-## Architecture
-No framework migration or new packages: the original storefront is HTML/CSS/vanilla JS. The new `liquid-metal.css` and `liquid-metal.js` contain an isolated design system. Existing catalogue, images, data client, routes, price and order logic are unchanged. The demo is noindex; the existing canonical URL is retained.
+## Iteration 2: mixed liquid glass and chrome
+The first prototype's WebGL orbit, moving drips, cursor reactive effects, scaling and page sweep were removed at the owner's request. The current skin uses static asymmetric smoked-glass surfaces, low-opacity layered highlights, metallic edge bevels, selectively blurred navigation/cart and restrained collection tinting. All animations are disabled, including image zoom on hover and smooth scrolling. No WebGL contexts, animation loop or new dependencies.
 
-- LiquidMetalBorder / DrippingChromeFrame: reusable SVG organic rim, layered chrome highlights, connected drops and optional hover movement.
-- MercuryButton / LiquidNavigation / LiquidCartDrawer: interactive frames and accessible original controls.
-- ChromeLogo: original logo displayed unmodified in a separate procedural WebGL sculpture. Uses signed distance, convex height field, normal calculation, reflection vectors and studio environment lighting; max 1 context and 640 × 240 canvas; 24–30 FPS cap; paused outside viewport/hidden; static SVG on reduced motion, data saving or GPU failure.
-- MetallicProductCard / CollectionMaterialProvider: collection accents and repeated-frame enhancement after render; photos unaffected; existing product detail views and full mockup retained.
-- MetallicPageTransition: non-blocking 550 ms decorative wave between catalogue selections; no navigation delays.
+The original logo, assets, 57-product snapshot, collections, sizes, prices, data client, routes and WhatsApp order flow remain unchanged. All paired image detail controls are retained. A small UI-only change makes catalogue scrolling immediate. The preview remains noindex.
 
-## Verify
-`node --check liquid-metal.js` and `node test-storefront-production.cjs` from the repository root. Existing regression test covers catalogue counts, T-shirt asset integrity, filters, front/back, sizing, cart quantity, order URL and read-only catalogue refresh. Do not send a real order while testing.
+Run `node --check liquid-metal.js` and `node test-storefront-production.cjs`. Do not send an actual WhatsApp order while testing.

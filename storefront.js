@@ -59,7 +59,7 @@
     document.querySelectorAll('[data-filter]').forEach(b=>{const active=b.dataset.filter===filter;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active))});
     $('shopHeading').textContent=collections[filter]?.title||({new:'Sensory Relics.',all:'All clothing.',hoodies:'Graphic hoodies.',tees:'Graphic T-shirts.'}[filter]||'All clothing.');
   }
-  function showShop(next,scroll=true){filter=next;query='';$('search').value='';sort='new';$('sort').value='new';limit=10;renderGrid();document.querySelector('.main-nav').classList.remove('open');$('mobileNav').setAttribute('aria-expanded','false');if(scroll)$('shop').scrollIntoView({behavior:window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
+  function showShop(next,scroll=true){filter=next;query='';$('search').value='';sort='new';$('sort').value='new';limit=10;renderGrid();document.querySelector('.main-nav').classList.remove('open');$('mobileNav').setAttribute('aria-expanded','false');if(scroll)$('shop').scrollIntoView({behavior:'auto',block:'start'});}
   function openProduct(id){
     const p=byId.get(id);if(!p){toast('This design is not currently available.');return}
     selected=p;size=null;$('viewControls').hidden=!p.splitMockup;setView('both');image($('detailImage'),p.image,p.name+' front and back mockup');$('detailCollection').textContent=groupOf(p.id)?.title||categoryLabel(p);$('productTitle').textContent=p.name;$('detailPrice').textContent=money(p.price);$('detailDescription').textContent=p.description||categoryLabel(p)+' by Chaos Cult.';$('addPrice').textContent=money(p.price);$('sizeHint').textContent='Choose your size';$('addBag').disabled=true;
